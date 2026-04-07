@@ -1,0 +1,3386 @@
+
+     Program PWSCF v.7.3.1 starts on 16May2025 at  2: 2:56 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on   512 processors
+
+     MPI processes distributed on     4 nodes
+     222868 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from In0.375Ga0.625As0.0Sb1.0_cube_2x2x2.4.scf.in
+Warning: card &CELL ignored
+Warning: card   CELL_DOFREE = 'ALL', ignored
+Warning: card / ignored
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+
+     K-points division:     npool     =       8
+     R & G space division:  proc/nbgrp/npool/nimage =      64
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     one sub-group per band group will be used
+     custom distributed-memory algorithm (size of sub-group:  6*  6 procs)
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         334     334     87                36804    36804    4893
+     Max         335     335     88                36809    36809    4898
+     Sum       21401   21401   5581              2355557  2355557  313273
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            1
+     lattice parameter (alat)  =      23.6697  a.u.
+     unit-cell volume          =   13261.0519 (a.u.)^3
+     number of atoms/cell      =           64
+     number of atomic types    =            4
+     number of electrons       =       896.00
+     number of Kohn-Sham states=          640
+     kinetic-energy cutoff     =     120.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-05
+     mixing beta               =       0.6500
+     number of iterations used =            8  plain     mixing
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Hubbard projectors: atomic
+     Hubbard parameters of DFT+U (Dudarev formulation) in eV:
+     U(As-4p) =  4.8596
+     U(Ga-4p) = -1.8700
+     U(In-5p) = -1.1000
+     U(Sb-5p) =  4.2326
+
+     Internal variables: lda_plus_u =T, lda_plus_u_kind = 0
+
+     celldm(1)=  23.669695  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.000000   0.000000 )  
+               a(3) = (   0.000000   0.000000   1.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  1.000000  0.000000 )  
+               b(3) = (  0.000000  0.000000  1.000000 )  
+
+
+     PseudoPot. # 1 for As read from file:
+     /work/i254/i254/gentles/data/pseudos/As.pbe.NC-SR.standard.v0.5.UPF
+     MD5 check sum: bfe1a874457ce592347346129958e7cf
+     Pseudo is Norm-conserving + core correction, Zval = 15.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of 1358 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 2 for Ga read from file:
+     /work/i254/i254/gentles/data/pseudos/Ga.pbe.NC-SR.standard.v0.5.UPF
+     MD5 check sum: 2bb81bf6f0a8d9832cf3329850435ecf
+     Pseudo is Norm-conserving + core correction, Zval = 13.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of 1902 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 3 for In read from file:
+     /work/i254/i254/gentles/data/pseudos/In.pbe.NC-SR.standard.v0.5.UPF
+     MD5 check sum: 835f4bf908c982ff75c88e16816a8d7f
+     Pseudo is Norm-conserving + core correction, Zval = 13.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of 1964 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     PseudoPot. # 4 for Sb read from file:
+     /work/i254/i254/gentles/data/pseudos/Sb.pbe.NC-SR.standard.v0.5.UPF
+     MD5 check sum: 127f69b6101c45666faeae1b5d611565
+     Pseudo is Norm-conserving + core correction, Zval = 15.0
+     Generated using ONCVPSP code by D. R. Hamann
+     Using radial grid of 1434 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+
+     atomic species   valence    mass     pseudopotential
+     As               15.00    74.92160     As( 1.00)
+     Ga               13.00    69.72300     Ga( 1.00)
+     In               13.00   114.81800     In( 1.00)
+     Sb               15.00   121.76000     Sb( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        In     tau(   1) = (  -0.0000740   0.0019210   0.0015980  )
+         2        Ga     tau(   2) = (   0.0002780   0.2529320   0.2533550  )
+         3        Ga     tau(   3) = (   0.2495300   0.0039880   0.2531410  )
+         4        In     tau(   4) = (   0.2513280   0.2514420   0.0001130  )
+         5        Sb     tau(   5) = (   0.1247590   0.1279370   0.1359920  )
+         6        Sb     tau(   6) = (   0.1268260   0.3729400   0.3751570  )
+         7        Sb     tau(   7) = (   0.3739740   0.1283550   0.3747980  )
+         8        Sb     tau(   8) = (   0.3792090   0.3794330   0.1309760  )
+         9        Ga     tau(   9) = (   0.0034520   0.0052430   0.4980050  )
+        10        Ga     tau(  10) = (   0.0011920   0.2519800   0.7469140  )
+        11        Ga     tau(  11) = (   0.2518520   0.0053880   0.7464820  )
+        12        Ga     tau(  12) = (   0.2485210   0.2485760   0.5001260  )
+        13        Sb     tau(  13) = (   0.1256420   0.1265520   0.6247500  )
+        14        Sb     tau(  14) = (   0.1186280   0.3787290   0.8720590  )
+        15        Sb     tau(  15) = (   0.3793020   0.1211380   0.8702580  )
+        16        Sb     tau(  16) = (   0.3689000   0.3673450   0.6299820  )
+        17        Ga     tau(  17) = (  -0.0016400   0.4979500   0.0033640  )
+        18        Ga     tau(  18) = (   0.0000720   0.7461970   0.2500010  )
+        19        Ga     tau(  19) = (   0.2469560   0.4962880   0.2499260  )
+        20        In     tau(  20) = (   0.2502070   0.7484450   0.0016240  )
+        21        Sb     tau(  21) = (   0.1208720   0.6186400   0.1297460  )
+        22        Sb     tau(  22) = (   0.1190460   0.8802110   0.3688330  )
+        23        Sb     tau(  23) = (   0.3689370   0.6195140   0.3690590  )
+        24        Sb     tau(  24) = (   0.3736780   0.8871790   0.1251500  )
+        25        Ga     tau(  25) = (   0.0019640   0.4945310   0.4965910  )
+        26        In     tau(  26) = (   0.0017850   0.7483740   0.7497730  )
+        27        Ga     tau(  27) = (   0.2479320   0.4942140   0.7502850  )
+        28        In     tau(  28) = (   0.2467370   0.7515560   0.4985330  )
+        29        Sb     tau(  29) = (   0.1250800   0.6130650   0.6238510  )
+        30        Sb     tau(  30) = (   0.1321310   0.8817760   0.8690380  )
+        31        Sb     tau(  31) = (   0.3740930   0.6123150   0.8758760  )
+        32        Sb     tau(  32) = (   0.3745570   0.8854390   0.6238020  )
+        33        Ga     tau(  33) = (   0.5000450   0.0036320   0.0002780  )
+        34        Ga     tau(  34) = (   0.5002630   0.2504530   0.2497920  )
+        35        In     tau(  35) = (   0.7500890   0.0031890   0.2499550  )
+        36        Ga     tau(  36) = (   0.7482770   0.2531310   0.0014000  )
+        37        Sb     tau(  37) = (   0.6206870   0.1311070   0.1202540  )
+        38        Sb     tau(  38) = (   0.6318860   0.3691540   0.3687220  )
+        39        Sb     tau(  39) = (   0.8802180   0.1307830   0.3789910  )
+        40        Sb     tau(  40) = (   0.8760340   0.3722320   0.1250650  )
+        41        Ga     tau(  41) = (   0.4965060   0.0075590   0.4999030  )
+        42        Ga     tau(  42) = (   0.4981980   0.2483320   0.7498570  )
+        43        In     tau(  43) = (   0.7484390   0.0048350   0.7501450  )
+        44        Ga     tau(  44) = (   0.7518310   0.2501520   0.4979550  )
+        45        Sb     tau(  45) = (   0.6202930   0.1329460   0.6191390  )
+        46        Sb     tau(  46) = (   0.6187730   0.3683690   0.8791740  )
+        47        Sb     tau(  47) = (   0.8751180   0.1379380   0.8756880  )
+        48        Sb     tau(  48) = (   0.8793800   0.3700810   0.6188260  )
+        49        Ga     tau(  49) = (   0.5011920   0.4960050   0.0017790  )
+        50        In     tau(  50) = (   0.4998040   0.7501720   0.2467740  )
+        51        Ga     tau(  51) = (   0.7535890   0.4959470   0.2467160  )
+        52        Ga     tau(  52) = (   0.7500780   0.7463530   0.0038550  )
+        53        Sb     tau(  53) = (   0.6297750   0.6180190   0.1213570  )
+        54        Sb     tau(  54) = (   0.6181920   0.8819190   0.3804830  )
+        55        Sb     tau(  55) = (   0.8802790   0.6173640   0.3698760  )
+        56        Sb     tau(  56) = (   0.8746640   0.8648030   0.1263970  )
+        57        In     tau(  57) = (   0.4984060   0.4932210   0.4982500  )
+        58        In     tau(  58) = (   0.4981280   0.7516100   0.7535240  )
+        59        In     tau(  59) = (   0.7517520   0.4949960   0.7530540  )
+        60        In     tau(  60) = (   0.7533130   0.7501190   0.4964650  )
+        61        Sb     tau(  61) = (   0.6254150   0.6239260   0.6249720  )
+        62        Sb     tau(  62) = (   0.6268010   0.8753100   0.8872260  )
+        63        Sb     tau(  63) = (   0.8754720   0.6245640   0.8852870  )
+        64        Sb     tau(  64) = (   0.8813790   0.8821860   0.6196890  )
+
+     number of k points=     8
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.2500000
+        k(    2) = (   0.0000000   0.0000000  -0.5000000), wk =   0.2500000
+        k(    3) = (   0.0000000  -0.5000000  -0.5000000), wk =   0.2500000
+        k(    4) = (  -0.5000000  -0.5000000  -0.5000000), wk =   0.2500000
+        k(    5) = (  -0.5000000   0.0000000   0.0000000), wk =   0.2500000
+        k(    6) = (   0.0000000  -0.5000000   0.0000000), wk =   0.2500000
+        k(    7) = (  -0.5000000   0.0000000   0.5000000), wk =   0.2500000
+        k(    8) = (  -0.5000000   0.5000000   0.0000000), wk =   0.2500000
+
+     Dense  grid:  2355557 G-vectors     FFT dimensions: ( 180, 180, 180)
+
+     Estimated max dynamical RAM per process >     364.58 MB
+
+     Estimated total dynamical RAM >     178.36 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge     895.8818, renormalised to     896.0000
+
+     STARTING HUBBARD OCCUPATIONS:
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM    3 ------------------------
+     Tr[ns(  3)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM    4 ------------------------
+     Tr[ns(  4)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM    5 ------------------------
+     Tr[ns(  5)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM    6 ------------------------
+     Tr[ns(  6)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM    7 ------------------------
+     Tr[ns(  7)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM    8 ------------------------
+     Tr[ns(  8)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM    9 ------------------------
+     Tr[ns(  9)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   10 ------------------------
+     Tr[ns( 10)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   11 ------------------------
+     Tr[ns( 11)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   12 ------------------------
+     Tr[ns( 12)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   13 ------------------------
+     Tr[ns( 13)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   14 ------------------------
+     Tr[ns( 14)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   15 ------------------------
+     Tr[ns( 15)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   16 ------------------------
+     Tr[ns( 16)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   17 ------------------------
+     Tr[ns( 17)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   18 ------------------------
+     Tr[ns( 18)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   19 ------------------------
+     Tr[ns( 19)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   20 ------------------------
+     Tr[ns( 20)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   21 ------------------------
+     Tr[ns( 21)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   22 ------------------------
+     Tr[ns( 22)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   23 ------------------------
+     Tr[ns( 23)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   24 ------------------------
+     Tr[ns( 24)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   25 ------------------------
+     Tr[ns( 25)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   26 ------------------------
+     Tr[ns( 26)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   27 ------------------------
+     Tr[ns( 27)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   28 ------------------------
+     Tr[ns( 28)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   29 ------------------------
+     Tr[ns( 29)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   30 ------------------------
+     Tr[ns( 30)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   31 ------------------------
+     Tr[ns( 31)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   32 ------------------------
+     Tr[ns( 32)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   33 ------------------------
+     Tr[ns( 33)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   34 ------------------------
+     Tr[ns( 34)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   35 ------------------------
+     Tr[ns( 35)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   36 ------------------------
+     Tr[ns( 36)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   37 ------------------------
+     Tr[ns( 37)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   38 ------------------------
+     Tr[ns( 38)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   39 ------------------------
+     Tr[ns( 39)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   40 ------------------------
+     Tr[ns( 40)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   41 ------------------------
+     Tr[ns( 41)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   42 ------------------------
+     Tr[ns( 42)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   43 ------------------------
+     Tr[ns( 43)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   44 ------------------------
+     Tr[ns( 44)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   45 ------------------------
+     Tr[ns( 45)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   46 ------------------------
+     Tr[ns( 46)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   47 ------------------------
+     Tr[ns( 47)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   48 ------------------------
+     Tr[ns( 48)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   49 ------------------------
+     Tr[ns( 49)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   50 ------------------------
+     Tr[ns( 50)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   51 ------------------------
+     Tr[ns( 51)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   52 ------------------------
+     Tr[ns( 52)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   53 ------------------------
+     Tr[ns( 53)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   54 ------------------------
+     Tr[ns( 54)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   55 ------------------------
+     Tr[ns( 55)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   56 ------------------------
+     Tr[ns( 56)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   57 ------------------------
+     Tr[ns( 57)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   58 ------------------------
+     Tr[ns( 58)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   59 ------------------------
+     Tr[ns( 59)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   60 ------------------------
+     Tr[ns( 60)] =   1.00000
+     eigenvalues:
+       0.167  0.167  0.167
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.167  0.000  0.000
+       0.000  0.167  0.000
+       0.000  0.000  0.167
+     ------------------------ ATOM   61 ------------------------
+     Tr[ns( 61)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   62 ------------------------
+     Tr[ns( 62)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   63 ------------------------
+     Tr[ns( 63)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+     ------------------------ ATOM   64 ------------------------
+     Tr[ns( 64)] =   3.00000
+     eigenvalues:
+       0.500  0.500  0.500
+     eigenvectors (columns):
+       1.000  0.000  0.000
+       0.000  1.000  0.000
+       0.000  0.000  1.000
+     occupation matrix ns (before diag.):
+       0.500  0.000  0.000
+       0.000  0.500  0.000
+       0.000  0.000  0.500
+
+     Number of occupied Hubbard levels =  128.0000
+
+     Atomic wfc used for Hubbard projectors are NOT orthogonalized
+
+     Starting wfcs are  576 randomized atomic wfcs +   64 random wfcs
+
+     total cpu time spent up to now is       14.6 secs
+
+     per-process dynamical memory:   246.6 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  7.0
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] =   4.31764
+     eigenvalues:
+       0.713  0.721  0.725
+     eigenvectors (columns):
+       0.086  0.805  0.587
+      -0.996  0.071  0.049
+      -0.002 -0.589  0.808
+     occupation matrix ns (before diag.):
+       0.722  0.001  0.002
+       0.001  0.713  0.000
+       0.002  0.000  0.724
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] =   4.50578
+     eigenvalues:
+       0.746  0.751  0.756
+     eigenvectors (columns):
+      -0.232  0.755 -0.614
+      -0.104  0.608  0.787
+       0.967  0.246 -0.063
+     occupation matrix ns (before diag.):
+       0.753 -0.003  0.001
+      -0.003  0.754  0.000
+       0.001  0.000  0.746
+     ------------------------ ATOM    3 ------------------------
+     Tr[ns(  3)] =   4.49815
+     eigenvalues:
+       0.741  0.748  0.760
+     eigenvectors (columns):
+       0.961  0.277  0.022
+      -0.086  0.223  0.971
+       0.264 -0.935  0.238
+     occupation matrix ns (before diag.):
+       0.742  0.001 -0.002
+       0.001  0.759  0.003
+      -0.002  0.003  0.749
+     ------------------------ ATOM    4 ------------------------
+     Tr[ns(  4)] =   4.30793
+     eigenvalues:
+       0.710  0.720  0.724
+     eigenvectors (columns):
+       0.083 -0.074 -0.994
+       0.249  0.967 -0.051
+       0.965 -0.243  0.099
+     occupation matrix ns (before diag.):
+       0.724  0.000 -0.001
+       0.000  0.719 -0.002
+      -0.001 -0.002  0.711
+     ------------------------ ATOM    5 ------------------------
+     Tr[ns(  5)] =   5.16562
+     eigenvalues:
+       0.849  0.860  0.873
+     eigenvectors (columns):
+      -0.046  0.998  0.054
+       0.705 -0.006  0.709
+      -0.708 -0.070  0.703
+     occupation matrix ns (before diag.):
+       0.860  0.001  0.000
+       0.001  0.862  0.012
+       0.000  0.012  0.861
+     ------------------------ ATOM    6 ------------------------
+     Tr[ns(  6)] =   5.06004
+     eigenvalues:
+       0.842  0.843  0.845
+     eigenvectors (columns):
+      -0.537  0.639  0.551
+       0.164 -0.561  0.811
+       0.827  0.526  0.197
+     occupation matrix ns (before diag.):
+       0.843  0.001  0.001
+       0.001  0.844  0.000
+       0.001  0.000  0.842
+     ------------------------ ATOM    7 ------------------------
+     Tr[ns(  7)] =   5.03510
+     eigenvalues:
+       0.838  0.839  0.841
+     eigenvectors (columns):
+      -0.357  0.915  0.187
+       0.023 -0.191  0.981
+       0.934  0.354  0.047
+     occupation matrix ns (before diag.):
+       0.839  0.000  0.000
+       0.000  0.841  0.000
+       0.000  0.000  0.838
+     ------------------------ ATOM    8 ------------------------
+     Tr[ns(  8)] =   5.10680
+     eigenvalues:
+       0.844  0.848  0.862
+     eigenvectors (columns):
+      -0.563  0.603 -0.565
+       0.194  0.761  0.619
+      -0.803 -0.239  0.546
+     occupation matrix ns (before diag.):
+       0.851 -0.004 -0.006
+      -0.004  0.853  0.005
+      -0.006  0.005  0.849
+     ------------------------ ATOM    9 ------------------------
+     Tr[ns(  9)] =   4.50237
+     eigenvalues:
+       0.742  0.752  0.757
+     eigenvectors (columns):
+      -0.170  0.443 -0.880
+      -0.982 -0.151  0.113
+      -0.082  0.884  0.460
+     occupation matrix ns (before diag.):
+       0.756 -0.002 -0.002
+      -0.002  0.743 -0.000
+      -0.002 -0.000  0.753
+     ------------------------ ATOM   10 ------------------------
+     Tr[ns( 10)] =   4.48466
+     eigenvalues:
+       0.739  0.745  0.758
+     eigenvectors (columns):
+       0.120 -0.159 -0.980
+       0.373  0.922 -0.104
+       0.920 -0.353  0.170
+     occupation matrix ns (before diag.):
+       0.758  0.001 -0.003
+       0.001  0.744 -0.002
+      -0.003 -0.002  0.741
+     ------------------------ ATOM   11 ------------------------
+     Tr[ns( 11)] =   4.53879
+     eigenvalues:
+       0.750  0.756  0.763
+     eigenvectors (columns):
+      -0.053 -0.847  0.530
+       0.143 -0.531 -0.835
+       0.988  0.032  0.149
+     occupation matrix ns (before diag.):
+       0.758 -0.003  0.001
+      -0.003  0.761 -0.002
+       0.001 -0.002  0.750
+     ------------------------ ATOM   12 ------------------------
+     Tr[ns( 12)] =   4.48304
+     eigenvalues:
+       0.739  0.746  0.756
+     eigenvectors (columns):
+      -0.073 -0.098 -0.992
+       0.185  0.977 -0.110
+       0.980 -0.191 -0.053
+     occupation matrix ns (before diag.):
+       0.756  0.001  0.001
+       0.001  0.746 -0.001
+       0.001 -0.001  0.739
+     ------------------------ ATOM   13 ------------------------
+     Tr[ns( 13)] =   5.04299
+     eigenvalues:
+       0.839  0.841  0.841
+     eigenvectors (columns):
+       0.007  0.522 -0.853
+       0.419  0.773  0.476
+       0.908 -0.360 -0.213
+     occupation matrix ns (before diag.):
+       0.841 -0.000  0.000
+      -0.000  0.841 -0.001
+       0.000 -0.001  0.839
+     ------------------------ ATOM   14 ------------------------
+     Tr[ns( 14)] =   5.09557
+     eigenvalues:
+       0.841  0.846  0.861
+     eigenvectors (columns):
+      -0.265  0.736  0.622
+       0.489  0.659 -0.571
+       0.831 -0.153  0.535
+     occupation matrix ns (before diag.):
+       0.851 -0.005  0.006
+      -0.005  0.850 -0.006
+       0.006 -0.006  0.847
+     ------------------------ ATOM   15 ------------------------
+     Tr[ns( 15)] =   5.11045
+     eigenvalues:
+       0.845  0.847  0.863
+     eigenvectors (columns):
+       0.273  0.729 -0.627
+       0.478 -0.669 -0.570
+       0.835  0.144  0.531
+     occupation matrix ns (before diag.):
+       0.853  0.005 -0.006
+       0.005  0.852 -0.006
+      -0.006 -0.006  0.850
+     ------------------------ ATOM   16 ------------------------
+     Tr[ns( 16)] =   5.10497
+     eigenvalues:
+       0.844  0.845  0.864
+     eigenvectors (columns):
+       0.552  0.565  0.614
+       0.105 -0.777  0.621
+      -0.827  0.278  0.488
+     occupation matrix ns (before diag.):
+       0.852  0.007  0.006
+       0.007  0.852  0.006
+       0.006  0.006  0.849
+     ------------------------ ATOM   17 ------------------------
+     Tr[ns( 17)] =   4.48903
+     eigenvalues:
+       0.743  0.750  0.752
+     eigenvectors (columns):
+      -0.141 -0.015 -0.990
+       0.953  0.269 -0.139
+      -0.268  0.963  0.023
+     occupation matrix ns (before diag.):
+       0.752  0.001 -0.000
+       0.001  0.744  0.002
+      -0.000  0.002  0.749
+     ------------------------ ATOM   18 ------------------------
+     Tr[ns( 18)] =   4.48967
+     eigenvalues:
+       0.740  0.742  0.763
+     eigenvectors (columns):
+      -0.995  0.094 -0.024
+       0.094  0.995  0.018
+      -0.026 -0.016  1.000
+     occupation matrix ns (before diag.):
+       0.740  0.000 -0.001
+       0.000  0.742  0.000
+      -0.001  0.000  0.763
+     ------------------------ ATOM   19 ------------------------
+     Tr[ns( 19)] =   4.52725
+     eigenvalues:
+       0.747  0.754  0.762
+     eigenvectors (columns):
+      -0.783  0.603 -0.151
+       0.151 -0.050 -0.987
+       0.603  0.796  0.052
+     occupation matrix ns (before diag.):
+       0.750  0.002  0.003
+       0.002  0.762 -0.001
+       0.003 -0.001  0.752
+     ------------------------ ATOM   20 ------------------------
+     Tr[ns( 20)] =   4.32354
+     eigenvalues:
+       0.703  0.717  0.742
+     eigenvectors (columns):
+      -0.245  0.968  0.047
+       0.967  0.241  0.075
+      -0.062 -0.064  0.996
+     occupation matrix ns (before diag.):
+       0.716  0.003  0.001
+       0.003  0.704  0.003
+       0.001  0.003  0.742
+     ------------------------ ATOM   21 ------------------------
+     Tr[ns( 21)] =   5.09930
+     eigenvalues:
+       0.841  0.845  0.863
+     eigenvectors (columns):
+       0.805  0.260  0.533
+      -0.568  0.595  0.568
+      -0.170 -0.760  0.627
+     occupation matrix ns (before diag.):
+       0.848  0.007  0.007
+       0.007  0.850  0.006
+       0.007  0.006  0.852
+     ------------------------ ATOM   22 ------------------------
+     Tr[ns( 22)] =   5.08693
+     eigenvalues:
+       0.839  0.844  0.861
+     eigenvectors (columns):
+       0.730 -0.466  0.500
+       0.682  0.549 -0.484
+      -0.049  0.694  0.718
+     occupation matrix ns (before diag.):
+       0.845 -0.007  0.006
+      -0.007  0.845 -0.006
+       0.006 -0.006  0.853
+     ------------------------ ATOM   23 ------------------------
+     Tr[ns( 23)] =   5.22529
+     eigenvalues:
+       0.857  0.877  0.878
+     eigenvectors (columns):
+       0.646  0.763 -0.017
+      -0.599  0.494 -0.630
+      -0.472  0.417  0.776
+     occupation matrix ns (before diag.):
+       0.869  0.008  0.006
+       0.008  0.870 -0.006
+       0.006 -0.006  0.873
+     ------------------------ ATOM   24 ------------------------
+     Tr[ns( 24)] =   5.15369
+     eigenvalues:
+       0.846  0.861  0.869
+     eigenvectors (columns):
+       0.753  0.047 -0.656
+       0.657 -0.019  0.754
+       0.023 -0.999 -0.045
+     occupation matrix ns (before diag.):
+       0.856 -0.011 -0.000
+      -0.011  0.859 -0.000
+      -0.000 -0.000  0.861
+     ------------------------ ATOM   25 ------------------------
+     Tr[ns( 25)] =   4.49166
+     eigenvalues:
+       0.744  0.750  0.752
+     eigenvectors (columns):
+      -0.105 -0.054 -0.993
+       0.242  0.967 -0.078
+       0.965 -0.249 -0.089
+     occupation matrix ns (before diag.):
+       0.752  0.000  0.001
+       0.000  0.750 -0.001
+       0.001 -0.001  0.744
+     ------------------------ ATOM   26 ------------------------
+     Tr[ns( 26)] =   4.34635
+     eigenvalues:
+       0.711  0.723  0.739
+     eigenvectors (columns):
+       0.288  0.946  0.149
+      -0.957  0.282  0.059
+       0.014 -0.159  0.987
+     occupation matrix ns (before diag.):
+       0.723  0.003  0.002
+       0.003  0.712  0.001
+       0.002  0.001  0.738
+     ------------------------ ATOM   27 ------------------------
+     Tr[ns( 27)] =   4.50909
+     eigenvalues:
+       0.741  0.755  0.758
+     eigenvectors (columns):
+       0.066  0.995  0.080
+       0.044 -0.083  0.996
+       0.997 -0.062 -0.049
+     occupation matrix ns (before diag.):
+       0.755  0.000 -0.001
+       0.000  0.758 -0.001
+      -0.001 -0.001  0.741
+     ------------------------ ATOM   28 ------------------------
+     Tr[ns( 28)] =   4.32972
+     eigenvalues:
+       0.710  0.718  0.737
+     eigenvectors (columns):
+       0.364  0.931  0.029
+       0.930 -0.365  0.047
+      -0.054 -0.010  0.999
+     occupation matrix ns (before diag.):
+       0.717 -0.003  0.001
+      -0.003  0.711  0.001
+       0.001  0.001  0.737
+     ------------------------ ATOM   29 ------------------------
+     Tr[ns( 29)] =   5.15752
+     eigenvalues:
+       0.845  0.862  0.872
+     eigenvectors (columns):
+      -0.677  0.010 -0.736
+       0.736 -0.030 -0.677
+       0.029  0.999 -0.013
+     occupation matrix ns (before diag.):
+       0.860  0.013  0.000
+       0.013  0.857 -0.000
+       0.000 -0.000  0.862
+     ------------------------ ATOM   30 ------------------------
+     Tr[ns( 30)] =   5.21846
+     eigenvalues:
+       0.859  0.874  0.877
+     eigenvectors (columns):
+       0.595 -0.717 -0.362
+       0.629  0.697 -0.345
+       0.500 -0.022  0.866
+     occupation matrix ns (before diag.):
+       0.869 -0.005 -0.005
+      -0.005  0.868 -0.005
+      -0.005 -0.005  0.872
+     ------------------------ ATOM   31 ------------------------
+     Tr[ns( 31)] =   5.14622
+     eigenvalues:
+       0.844  0.859  0.870
+     eigenvectors (columns):
+       0.707  0.043  0.706
+      -0.707  0.008  0.707
+       0.024 -0.999  0.036
+     occupation matrix ns (before diag.):
+       0.857  0.013  0.000
+       0.013  0.857  0.001
+       0.000  0.001  0.859
+     ------------------------ ATOM   32 ------------------------
+     Tr[ns( 32)] =   5.15322
+     eigenvalues:
+       0.845  0.861  0.870
+     eigenvectors (columns):
+      -0.694  0.003  0.720
+      -0.720  0.035 -0.694
+       0.027  0.999  0.022
+     occupation matrix ns (before diag.):
+       0.858 -0.012  0.000
+      -0.012  0.857  0.000
+       0.000  0.000  0.861
+     ------------------------ ATOM   33 ------------------------
+     Tr[ns( 33)] =   4.51121
+     eigenvalues:
+       0.749  0.751  0.756
+     eigenvectors (columns):
+       0.982  0.047  0.183
+       0.180  0.061 -0.982
+      -0.057  0.997  0.052
+     occupation matrix ns (before diag.):
+       0.749 -0.001  0.000
+      -0.001  0.756 -0.000
+       0.000 -0.000  0.751
+     ------------------------ ATOM   34 ------------------------
+     Tr[ns( 34)] =   4.47507
+     eigenvalues:
+       0.741  0.744  0.752
+     eigenvectors (columns):
+      -0.442  0.860  0.253
+       0.031 -0.267  0.963
+       0.896  0.434  0.091
+     occupation matrix ns (before diag.):
+       0.744  0.002  0.001
+       0.002  0.751  0.001
+       0.001  0.001  0.742
+     ------------------------ ATOM   35 ------------------------
+     Tr[ns( 35)] =   4.32679
+     eigenvalues:
+       0.716  0.721  0.726
+     eigenvectors (columns):
+       0.830 -0.509 -0.227
+       0.335  0.130  0.933
+       0.445  0.851 -0.279
+     occupation matrix ns (before diag.):
+       0.718 -0.002 -0.002
+      -0.002  0.725 -0.002
+      -0.002 -0.002  0.721
+     ------------------------ ATOM   36 ------------------------
+     Tr[ns( 36)] =   4.50641
+     eigenvalues:
+       0.734  0.751  0.768
+     eigenvectors (columns):
+      -0.002 -0.997  0.074
+      -0.074 -0.073 -0.995
+       0.997 -0.008 -0.074
+     occupation matrix ns (before diag.):
+       0.751 -0.001 -0.000
+      -0.001  0.767  0.002
+      -0.000  0.002  0.734
+     ------------------------ ATOM   37 ------------------------
+     Tr[ns( 37)] =   5.10252
+     eigenvalues:
+       0.843  0.846  0.863
+     eigenvectors (columns):
+       0.766 -0.348  0.540
+       0.070 -0.790 -0.609
+      -0.639 -0.504  0.581
+     occupation matrix ns (before diag.):
+       0.849 -0.006  0.007
+      -0.006  0.852 -0.006
+       0.007 -0.006  0.850
+     ------------------------ ATOM   38 ------------------------
+     Tr[ns( 38)] =   5.09612
+     eigenvalues:
+       0.842  0.843  0.863
+     eigenvectors (columns):
+       0.499  0.668 -0.552
+       0.185 -0.705 -0.685
+       0.847 -0.239  0.475
+     occupation matrix ns (before diag.):
+       0.849  0.007 -0.006
+       0.007  0.852 -0.007
+      -0.006 -0.007  0.847
+     ------------------------ ATOM   39 ------------------------
+     Tr[ns( 39)] =   5.11500
+     eigenvalues:
+       0.846  0.848  0.864
+     eigenvectors (columns):
+      -0.756  0.363 -0.545
+      -0.057  0.792  0.608
+      -0.652 -0.490  0.578
+     occupation matrix ns (before diag.):
+       0.851 -0.005 -0.006
+      -0.005  0.854  0.006
+      -0.006  0.006  0.852
+     ------------------------ ATOM   40 ------------------------
+     Tr[ns( 40)] =   5.04640
+     eigenvalues:
+       0.839  0.841  0.843
+     eigenvectors (columns):
+      -0.201  0.979  0.022
+      -0.065 -0.036  0.997
+       0.977  0.199  0.070
+     occupation matrix ns (before diag.):
+       0.841  0.000  0.000
+       0.000  0.843  0.000
+       0.000  0.000  0.839
+     ------------------------ ATOM   41 ------------------------
+     Tr[ns( 41)] =   4.51614
+     eigenvalues:
+       0.748  0.753  0.757
+     eigenvectors (columns):
+       0.815  0.524  0.247
+       0.553 -0.831 -0.063
+      -0.172 -0.188  0.967
+     occupation matrix ns (before diag.):
+       0.750 -0.002  0.002
+      -0.002  0.752  0.000
+       0.002  0.000  0.756
+     ------------------------ ATOM   42 ------------------------
+     Tr[ns( 42)] =   4.51164
+     eigenvalues:
+       0.744  0.752  0.760
+     eigenvectors (columns):
+       0.002  0.012 -1.000
+      -0.040  0.999  0.012
+       0.999  0.040  0.003
+     occupation matrix ns (before diag.):
+       0.760 -0.000 -0.000
+      -0.000  0.752  0.000
+      -0.000  0.000  0.744
+     ------------------------ ATOM   43 ------------------------
+     Tr[ns( 43)] =   4.30572
+     eigenvalues:
+       0.713  0.714  0.725
+     eigenvectors (columns):
+      -0.185 -0.212  0.960
+       0.887 -0.455  0.070
+       0.422  0.865  0.272
+     occupation matrix ns (before diag.):
+       0.725  0.001  0.003
+       0.001  0.713 -0.000
+       0.003 -0.000  0.715
+     ------------------------ ATOM   44 ------------------------
+     Tr[ns( 44)] =   4.51049
+     eigenvalues:
+       0.740  0.752  0.764
+     eigenvectors (columns):
+      -0.031  0.999  0.042
+      -0.029 -0.043  0.999
+       0.999  0.030  0.030
+     occupation matrix ns (before diag.):
+       0.752  0.001  0.000
+       0.001  0.764  0.001
+       0.000  0.001  0.740
+     ------------------------ ATOM   45 ------------------------
+     Tr[ns( 45)] =   5.09821
+     eigenvalues:
+       0.842  0.846  0.861
+     eigenvectors (columns):
+      -0.514  0.633  0.578
+       0.235  0.753 -0.615
+       0.825  0.180  0.536
+     occupation matrix ns (before diag.):
+       0.850 -0.005  0.007
+      -0.005  0.852 -0.006
+       0.007 -0.006  0.847
+     ------------------------ ATOM   46 ------------------------
+     Tr[ns( 46)] =   5.11078
+     eigenvalues:
+       0.844  0.847  0.865
+     eigenvectors (columns):
+       0.233  0.775  0.588
+       0.460 -0.620  0.636
+      -0.857 -0.122  0.501
+     occupation matrix ns (before diag.):
+       0.853  0.007  0.006
+       0.007  0.853  0.007
+       0.006  0.007  0.849
+     ------------------------ ATOM   47 ------------------------
+     Tr[ns( 47)] =   5.15026
+     eigenvalues:
+       0.848  0.857  0.870
+     eigenvectors (columns):
+       0.712  0.003 -0.703
+       0.702 -0.029  0.711
+      -0.018 -1.000 -0.022
+     occupation matrix ns (before diag.):
+       0.859 -0.011  0.000
+      -0.011  0.859 -0.000
+       0.000 -0.000  0.857
+     ------------------------ ATOM   48 ------------------------
+     Tr[ns( 48)] =   5.10444
+     eigenvalues:
+       0.843  0.845  0.864
+     eigenvectors (columns):
+       0.427  0.630 -0.649
+       0.252 -0.771 -0.584
+       0.869 -0.086  0.488
+     occupation matrix ns (before diag.):
+       0.853  0.007 -0.007
+       0.007  0.851 -0.006
+      -0.007 -0.006  0.848
+     ------------------------ ATOM   49 ------------------------
+     Tr[ns( 49)] =   4.49862
+     eigenvalues:
+       0.742  0.752  0.756
+     eigenvectors (columns):
+       0.124 -0.143  0.982
+      -0.031 -0.990 -0.141
+       0.992 -0.013 -0.127
+     occupation matrix ns (before diag.):
+       0.755 -0.000 -0.002
+      -0.000  0.752  0.000
+      -0.002  0.000  0.742
+     ------------------------ ATOM   50 ------------------------
+     Tr[ns( 50)] =   4.33597
+     eigenvalues:
+       0.711  0.716  0.741
+     eigenvectors (columns):
+       0.854  0.506 -0.124
+      -0.520  0.844 -0.135
+       0.036  0.180  0.983
+     occupation matrix ns (before diag.):
+       0.713  0.003 -0.003
+       0.003  0.715 -0.003
+      -0.003 -0.003  0.740
+     ------------------------ ATOM   51 ------------------------
+     Tr[ns( 51)] =   4.47723
+     eigenvalues:
+       0.744  0.745  0.749
+     eigenvectors (columns):
+       0.990  0.120  0.078
+       0.065  0.105 -0.992
+      -0.127  0.987  0.096
+     occupation matrix ns (before diag.):
+       0.744 -0.000  0.000
+      -0.000  0.749 -0.000
+       0.000 -0.000  0.745
+     ------------------------ ATOM   52 ------------------------
+     Tr[ns( 52)] =   4.54034
+     eigenvalues:
+       0.746  0.760  0.765
+     eigenvectors (columns):
+      -0.998  0.023  0.056
+       0.015  0.992 -0.128
+       0.059  0.127  0.990
+     occupation matrix ns (before diag.):
+       0.746  0.000  0.001
+       0.000  0.760 -0.001
+       0.001 -0.001  0.765
+     ------------------------ ATOM   53 ------------------------
+     Tr[ns( 53)] =   5.09645
+     eigenvalues:
+       0.840  0.845  0.862
+     eigenvectors (columns):
+       0.854  0.189 -0.486
+      -0.486  0.623 -0.613
+       0.187  0.760  0.623
+     occupation matrix ns (before diag.):
+       0.846  0.007 -0.006
+       0.007  0.851 -0.006
+      -0.006 -0.006  0.852
+     ------------------------ ATOM   54 ------------------------
+     Tr[ns( 54)] =   5.22004
+     eigenvalues:
+       0.859  0.874  0.877
+     eigenvectors (columns):
+       0.711 -0.650  0.269
+       0.523  0.744  0.415
+      -0.470 -0.155  0.869
+     occupation matrix ns (before diag.):
+       0.867 -0.005  0.006
+      -0.005  0.870  0.005
+       0.006  0.005  0.873
+     ------------------------ ATOM   55 ------------------------
+     Tr[ns( 55)] =   5.08980
+     eigenvalues:
+       0.839  0.843  0.863
+     eigenvectors (columns):
+       0.789  0.345 -0.509
+      -0.609  0.551 -0.571
+       0.084  0.760  0.644
+     occupation matrix ns (before diag.):
+       0.846  0.007 -0.007
+       0.007  0.848 -0.007
+      -0.007 -0.007  0.851
+     ------------------------ ATOM   56 ------------------------
+     Tr[ns( 56)] =   5.15537
+     eigenvalues:
+       0.845  0.862  0.870
+     eigenvectors (columns):
+       0.730 -0.006  0.684
+      -0.684 -0.013  0.729
+       0.004 -1.000 -0.013
+     occupation matrix ns (before diag.):
+       0.857  0.013 -0.000
+       0.013  0.859 -0.000
+      -0.000 -0.000  0.862
+     ------------------------ ATOM   57 ------------------------
+     Tr[ns( 57)] =   4.32275
+     eigenvalues:
+       0.714  0.720  0.727
+     eigenvectors (columns):
+      -0.116 -0.773 -0.624
+       0.069  0.620 -0.781
+       0.991 -0.134 -0.018
+     occupation matrix ns (before diag.):
+       0.723  0.004  0.001
+       0.004  0.725 -0.000
+       0.001 -0.000  0.714
+     ------------------------ ATOM   58 ------------------------
+     Tr[ns( 58)] =   4.32220
+     eigenvalues:
+       0.710  0.721  0.731
+     eigenvectors (columns):
+      -0.246  0.951  0.189
+      -0.967 -0.255  0.025
+       0.072 -0.177  0.982
+     occupation matrix ns (before diag.):
+       0.720 -0.003  0.002
+      -0.003  0.710  0.001
+       0.002  0.001  0.730
+     ------------------------ ATOM   59 ------------------------
+     Tr[ns( 59)] =   4.33766
+     eigenvalues:
+       0.717  0.723  0.730
+     eigenvectors (columns):
+       0.304 -0.303 -0.903
+      -0.397  0.821 -0.409
+       0.866  0.483  0.129
+     occupation matrix ns (before diag.):
+       0.728  0.003 -0.002
+       0.003  0.723  0.002
+      -0.002  0.002  0.718
+     ------------------------ ATOM   60 ------------------------
+     Tr[ns( 60)] =   4.35694
+     eigenvalues:
+       0.709  0.730  0.739
+     eigenvectors (columns):
+       0.986  0.067 -0.151
+      -0.122  0.910 -0.397
+       0.111  0.410  0.905
+     occupation matrix ns (before diag.):
+       0.710  0.003 -0.004
+       0.003  0.731 -0.003
+      -0.004 -0.003  0.737
+     ------------------------ ATOM   61 ------------------------
+     Tr[ns( 61)] =   5.27138
+     eigenvalues:
+       0.876  0.879  0.880
+     eigenvectors (columns):
+       0.842 -0.436  0.318
+      -0.531 -0.773  0.347
+      -0.095  0.461  0.882
+     occupation matrix ns (before diag.):
+       0.877  0.001  0.000
+       0.001  0.879  0.000
+       0.000  0.000  0.880
+     ------------------------ ATOM   62 ------------------------
+     Tr[ns( 62)] =   5.13973
+     eigenvalues:
+       0.846  0.854  0.870
+     eigenvectors (columns):
+       0.094  0.995  0.032
+       0.746 -0.091  0.659
+      -0.659  0.038  0.751
+     occupation matrix ns (before diag.):
+       0.854 -0.000  0.001
+      -0.000  0.856  0.012
+       0.001  0.012  0.859
+     ------------------------ ATOM   63 ------------------------
+     Tr[ns( 63)] =   5.16299
+     eigenvalues:
+       0.848  0.860  0.873
+     eigenvectors (columns):
+      -0.144  0.986  0.081
+       0.741  0.053  0.669
+      -0.656 -0.156  0.738
+     occupation matrix ns (before diag.):
+       0.860  0.002 -0.000
+       0.002  0.860  0.012
+      -0.000  0.012  0.862
+     ------------------------ ATOM   64 ------------------------
+     Tr[ns( 64)] =   5.21140
+     eigenvalues:
+       0.857  0.873  0.876
+     eigenvectors (columns):
+      -0.601  0.746 -0.288
+      -0.613 -0.661 -0.433
+      -0.513 -0.084  0.854
+     occupation matrix ns (before diag.):
+       0.867 -0.006 -0.006
+      -0.006  0.867 -0.006
+      -0.006 -0.006  0.871
+
+     Number of occupied Hubbard levels =  306.1329
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     Davidson diagonalization with overlap
+     ethr =  9.22E-05,  avg # of iterations = 14.6
+
+     total cpu time spent up to now is      103.7 secs
+
+     total energy              =  -10473.73610221 Ry
+     estimated scf accuracy    <       0.84794302 Ry
+
+     iteration #  2     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  9.46E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is      134.7 secs
+
+     total energy              =  -10474.24491625 Ry
+     estimated scf accuracy    <       0.94492009 Ry
+
+     iteration #  3     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  9.46E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is      162.1 secs
+
+     total energy              =  -10474.24763909 Ry
+     estimated scf accuracy    <       0.20509981 Ry
+
+     iteration #  4     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  2.29E-05,  avg # of iterations = 14.8
+
+     total cpu time spent up to now is      216.1 secs
+
+     total energy              =  -10474.21036295 Ry
+     estimated scf accuracy    <       0.52939336 Ry
+
+     iteration #  5     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  2.29E-05,  avg # of iterations = 15.2
+
+     total cpu time spent up to now is      260.6 secs
+
+     total energy              =  -10474.29057945 Ry
+     estimated scf accuracy    <       0.02948531 Ry
+
+     iteration #  6     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  3.29E-06,  avg # of iterations = 15.2
+
+     total cpu time spent up to now is      304.1 secs
+
+     total energy              =  -10474.29701709 Ry
+     estimated scf accuracy    <       0.00539042 Ry
+
+     iteration #  7     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  6.02E-07,  avg # of iterations =  2.4
+
+     total cpu time spent up to now is      332.2 secs
+
+     total energy              =  -10474.29787169 Ry
+     estimated scf accuracy    <       0.00070769 Ry
+
+     iteration #  8     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  7.90E-08,  avg # of iterations =  4.8
+
+     total cpu time spent up to now is      362.2 secs
+
+     total energy              =  -10474.29798809 Ry
+     estimated scf accuracy    <       0.00040680 Ry
+
+     iteration #  9     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  4.54E-08,  avg # of iterations =  2.4
+
+     total cpu time spent up to now is      390.6 secs
+
+     total energy              =  -10474.29805830 Ry
+     estimated scf accuracy    <       0.00005401 Ry
+
+     iteration # 10     ecut=   120.00 Ry     beta= 0.65
+     Davidson diagonalization with overlap
+     ethr =  6.03E-09,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      426.0 secs
+
+     End of self-consistent calculation
+
+     =================== HUBBARD OCCUPATIONS ===================
+     ------------------------ ATOM    1 ------------------------
+     Tr[ns(  1)] =   4.23522
+     eigenvalues:
+       0.700  0.708  0.710
+     eigenvectors (columns):
+       0.100  0.809  0.580
+      -0.995  0.077  0.064
+       0.007 -0.583  0.812
+     occupation matrix ns (before diag.):
+       0.708  0.001  0.001
+       0.001  0.700  0.000
+       0.001  0.000  0.709
+     ------------------------ ATOM    2 ------------------------
+     Tr[ns(  2)] =   4.28362
+     eigenvalues:
+       0.709  0.714  0.719
+     eigenvectors (columns):
+      -0.189  0.789 -0.585
+      -0.165  0.562  0.811
+       0.968  0.250  0.024
+     occupation matrix ns (before diag.):
+       0.716 -0.002  0.001
+      -0.002  0.717  0.001
+       0.001  0.001  0.709
+     ------------------------ ATOM    3 ------------------------
+     Tr[ns(  3)] =   4.27471
+     eigenvalues:
+       0.704  0.711  0.722
+     eigenvectors (columns):
+       0.973  0.233  0.006
+      -0.057  0.216  0.975
+       0.225 -0.948  0.224
+     occupation matrix ns (before diag.):
+       0.705  0.000 -0.001
+       0.000  0.721  0.002
+      -0.001  0.002  0.711
+     ------------------------ ATOM    4 ------------------------
+     Tr[ns(  4)] =   4.22497
+     eigenvalues:
+       0.697  0.705  0.710
+     eigenvectors (columns):
+       0.116 -0.093 -0.989
+       0.234  0.970 -0.064
+       0.965 -0.224  0.134
+     occupation matrix ns (before diag.):
+       0.710  0.000 -0.001
+       0.000  0.705 -0.002
+      -0.001 -0.002  0.698
+     ------------------------ ATOM    5 ------------------------
+     Tr[ns(  5)] =   5.31915
+     eigenvalues:
+       0.878  0.887  0.895
+     eigenvectors (columns):
+       0.021 -0.999  0.042
+      -0.696 -0.045 -0.717
+       0.718 -0.015 -0.696
+     occupation matrix ns (before diag.):
+       0.887 -0.000 -0.000
+      -0.000  0.887  0.008
+      -0.000  0.008  0.886
+     ------------------------ ATOM    6 ------------------------
+     Tr[ns(  6)] =   5.24549
+     eigenvalues:
+       0.873  0.874  0.875
+     eigenvectors (columns):
+      -0.238 -0.667 -0.706
+      -0.191  0.745 -0.639
+       0.952 -0.017 -0.305
+     occupation matrix ns (before diag.):
+       0.875  0.000  0.001
+       0.000  0.875  0.000
+       0.001  0.000  0.873
+     ------------------------ ATOM    7 ------------------------
+     Tr[ns(  7)] =   5.23255
+     eigenvalues:
+       0.871  0.872  0.874
+     eigenvectors (columns):
+      -0.122  0.825 -0.552
+      -0.046  0.550  0.834
+       0.991  0.127 -0.029
+     occupation matrix ns (before diag.):
+       0.872 -0.001  0.000
+      -0.001  0.873  0.000
+       0.000  0.000  0.871
+     ------------------------ ATOM    8 ------------------------
+     Tr[ns(  8)] =   5.27900
+     eigenvalues:
+       0.874  0.877  0.888
+     eigenvectors (columns):
+      -0.530  0.589 -0.610
+       0.213  0.788  0.577
+      -0.821 -0.176  0.543
+     occupation matrix ns (before diag.):
+       0.880 -0.003 -0.005
+      -0.003  0.881  0.004
+      -0.005  0.004  0.878
+     ------------------------ ATOM    9 ------------------------
+     Tr[ns(  9)] =   4.27819
+     eigenvalues:
+       0.705  0.714  0.720
+     eigenvectors (columns):
+      -0.194  0.410 -0.891
+      -0.977 -0.161  0.139
+      -0.087  0.898  0.432
+     occupation matrix ns (before diag.):
+       0.718 -0.002 -0.002
+      -0.002  0.706 -0.000
+      -0.002 -0.000  0.715
+     ------------------------ ATOM   10 ------------------------
+     Tr[ns( 10)] =   4.26478
+     eigenvalues:
+       0.702  0.709  0.721
+     eigenvectors (columns):
+       0.114 -0.134 -0.984
+       0.401  0.913 -0.078
+       0.909 -0.386  0.158
+     occupation matrix ns (before diag.):
+       0.721  0.001 -0.003
+       0.001  0.708 -0.002
+      -0.003 -0.002  0.704
+     ------------------------ ATOM   11 ------------------------
+     Tr[ns( 11)] =   4.30838
+     eigenvalues:
+       0.712  0.718  0.725
+     eigenvectors (columns):
+       0.001  0.843 -0.539
+       0.163  0.531  0.831
+       0.987 -0.089 -0.136
+     occupation matrix ns (before diag.):
+       0.720 -0.003  0.000
+      -0.003  0.722 -0.002
+       0.000 -0.002  0.712
+     ------------------------ ATOM   12 ------------------------
+     Tr[ns( 12)] =   4.26267
+     eigenvalues:
+       0.703  0.709  0.720
+     eigenvectors (columns):
+      -0.077 -0.083 -0.994
+       0.113  0.989 -0.091
+       0.991 -0.119 -0.067
+     occupation matrix ns (before diag.):
+       0.719  0.001  0.001
+       0.001  0.709 -0.001
+       0.001 -0.001  0.703
+     ------------------------ ATOM   13 ------------------------
+     Tr[ns( 13)] =   5.23652
+     eigenvalues:
+       0.871  0.872  0.875
+     eigenvectors (columns):
+       0.119  0.544 -0.831
+       0.457  0.713  0.532
+       0.882 -0.443 -0.164
+     occupation matrix ns (before diag.):
+       0.874 -0.001  0.000
+      -0.001  0.873 -0.001
+       0.000 -0.001  0.872
+     ------------------------ ATOM   14 ------------------------
+     Tr[ns( 14)] =   5.27294
+     eigenvalues:
+       0.873  0.876  0.887
+     eigenvectors (columns):
+      -0.244  0.723  0.646
+       0.484  0.668 -0.565
+       0.840 -0.175  0.513
+     occupation matrix ns (before diag.):
+       0.881 -0.004  0.004
+      -0.004  0.879 -0.004
+       0.004 -0.004  0.877
+     ------------------------ ATOM   15 ------------------------
+     Tr[ns( 15)] =   5.28247
+     eigenvalues:
+       0.875  0.878  0.888
+     eigenvectors (columns):
+       0.368  0.657 -0.658
+       0.393 -0.751 -0.531
+       0.843  0.063  0.535
+     occupation matrix ns (before diag.):
+       0.882  0.003 -0.004
+       0.003  0.880 -0.004
+      -0.004 -0.004  0.879
+     ------------------------ ATOM   16 ------------------------
+     Tr[ns( 16)] =   5.27842
+     eigenvalues:
+       0.874  0.876  0.889
+     eigenvectors (columns):
+       0.466  0.608  0.643
+       0.205 -0.781  0.590
+      -0.861  0.143  0.488
+     occupation matrix ns (before diag.):
+       0.881  0.005  0.005
+       0.005  0.880  0.004
+       0.005  0.004  0.878
+     ------------------------ ATOM   17 ------------------------
+     Tr[ns( 17)] =   4.26886
+     eigenvalues:
+       0.707  0.713  0.715
+     eigenvectors (columns):
+      -0.054 -0.194 -0.979
+       0.959  0.262 -0.105
+      -0.277  0.945 -0.172
+     occupation matrix ns (before diag.):
+       0.715  0.001  0.000
+       0.001  0.707  0.002
+       0.000  0.002  0.712
+     ------------------------ ATOM   18 ------------------------
+     Tr[ns( 18)] =   4.26798
+     eigenvalues:
+       0.703  0.705  0.725
+     eigenvectors (columns):
+      -0.963  0.271 -0.015
+       0.271  0.963  0.002
+      -0.015  0.002  1.000
+     occupation matrix ns (before diag.):
+       0.703  0.001 -0.000
+       0.001  0.705  0.000
+      -0.000  0.000  0.725
+     ------------------------ ATOM   19 ------------------------
+     Tr[ns( 19)] =   4.30045
+     eigenvalues:
+       0.710  0.716  0.724
+     eigenvectors (columns):
+      -0.798  0.585 -0.145
+       0.123 -0.078 -0.989
+       0.590  0.807  0.009
+     occupation matrix ns (before diag.):
+       0.712  0.002  0.003
+       0.002  0.724 -0.001
+       0.003 -0.001  0.714
+     ------------------------ ATOM   20 ------------------------
+     Tr[ns( 20)] =   4.23854
+     eigenvalues:
+       0.691  0.703  0.725
+     eigenvectors (columns):
+      -0.190  0.981  0.049
+       0.980  0.186  0.073
+      -0.063 -0.062  0.996
+     occupation matrix ns (before diag.):
+       0.703  0.002  0.001
+       0.002  0.691  0.002
+       0.001  0.002  0.725
+     ------------------------ ATOM   21 ------------------------
+     Tr[ns( 21)] =   5.27624
+     eigenvalues:
+       0.874  0.876  0.888
+     eigenvectors (columns):
+       0.821  0.130  0.556
+      -0.471  0.705  0.530
+      -0.323 -0.697  0.640
+     occupation matrix ns (before diag.):
+       0.879  0.004  0.005
+       0.004  0.879  0.004
+       0.005  0.004  0.881
+     ------------------------ ATOM   22 ------------------------
+     Tr[ns( 22)] =   5.26951
+     eigenvalues:
+       0.872  0.875  0.888
+     eigenvectors (columns):
+       0.680 -0.493  0.544
+       0.734  0.451 -0.509
+       0.006  0.744  0.668
+     occupation matrix ns (before diag.):
+       0.877 -0.005  0.005
+      -0.005  0.877 -0.005
+       0.005 -0.005  0.881
+     ------------------------ ATOM   23 ------------------------
+     Tr[ns( 23)] =   5.36017
+     eigenvalues:
+       0.885  0.897  0.898
+     eigenvectors (columns):
+       0.617  0.758  0.212
+      -0.611  0.631 -0.477
+      -0.495  0.165  0.853
+     occupation matrix ns (before diag.):
+       0.893  0.004  0.004
+       0.004  0.893 -0.004
+       0.004 -0.004  0.895
+     ------------------------ ATOM   24 ------------------------
+     Tr[ns( 24)] =   5.31454
+     eigenvalues:
+       0.876  0.887  0.894
+     eigenvectors (columns):
+       0.730  0.057 -0.681
+       0.683 -0.025  0.730
+       0.024 -0.998 -0.057
+     occupation matrix ns (before diag.):
+       0.885 -0.009  0.000
+      -0.009  0.886 -0.000
+       0.000 -0.000  0.887
+     ------------------------ ATOM   25 ------------------------
+     Tr[ns( 25)] =   4.27036
+     eigenvalues:
+       0.707  0.713  0.716
+     eigenvectors (columns):
+      -0.040 -0.280 -0.959
+       0.235  0.930 -0.282
+       0.971 -0.237  0.029
+     occupation matrix ns (before diag.):
+       0.715  0.001  0.000
+       0.001  0.713 -0.001
+       0.000 -0.001  0.707
+     ------------------------ ATOM   26 ------------------------
+     Tr[ns( 26)] =   4.25768
+     eigenvalues:
+       0.698  0.709  0.722
+     eigenvectors (columns):
+       0.274  0.953  0.130
+      -0.961  0.267  0.066
+       0.028 -0.143  0.989
+     occupation matrix ns (before diag.):
+       0.708  0.003  0.002
+       0.003  0.699  0.001
+       0.002  0.001  0.722
+     ------------------------ ATOM   27 ------------------------
+     Tr[ns( 27)] =   4.28437
+     eigenvalues:
+       0.704  0.718  0.720
+     eigenvectors (columns):
+       0.039 -0.976 -0.213
+       0.058  0.215 -0.975
+       0.998  0.026  0.065
+     occupation matrix ns (before diag.):
+       0.718  0.001 -0.001
+       0.001  0.720 -0.001
+      -0.001 -0.001  0.704
+     ------------------------ ATOM   28 ------------------------
+     Tr[ns( 28)] =   4.24144
+     eigenvalues:
+       0.696  0.704  0.721
+     eigenvectors (columns):
+       0.341  0.939  0.031
+       0.939 -0.342  0.042
+      -0.051 -0.015  0.999
+     occupation matrix ns (before diag.):
+       0.703 -0.002  0.001
+      -0.002  0.697  0.001
+       0.001  0.001  0.721
+     ------------------------ ATOM   29 ------------------------
+     Tr[ns( 29)] =   5.31593
+     eigenvalues:
+       0.876  0.887  0.894
+     eigenvectors (columns):
+       0.664  0.036  0.747
+      -0.747 -0.014  0.665
+      -0.034  0.999 -0.018
+     occupation matrix ns (before diag.):
+       0.886  0.009  0.000
+       0.009  0.884 -0.000
+       0.000 -0.000  0.887
+     ------------------------ ATOM   30 ------------------------
+     Tr[ns( 30)] =   5.35821
+     eigenvalues:
+       0.886  0.896  0.897
+     eigenvectors (columns):
+      -0.592 -0.333  0.733
+      -0.645  0.741 -0.184
+      -0.482 -0.583 -0.654
+     occupation matrix ns (before diag.):
+       0.893 -0.004 -0.003
+      -0.004  0.892 -0.003
+      -0.003 -0.003  0.894
+     ------------------------ ATOM   31 ------------------------
+     Tr[ns( 31)] =   5.30997
+     eigenvalues:
+       0.876  0.886  0.893
+     eigenvectors (columns):
+       0.689 -0.059  0.722
+      -0.723  0.012  0.691
+       0.049  0.998  0.034
+     occupation matrix ns (before diag.):
+       0.885  0.009 -0.000
+       0.009  0.884  0.001
+      -0.000  0.001  0.886
+     ------------------------ ATOM   32 ------------------------
+     Tr[ns( 32)] =   5.31526
+     eigenvalues:
+       0.877  0.887  0.894
+     eigenvectors (columns):
+       0.678  0.024 -0.735
+       0.735 -0.000  0.678
+      -0.016  1.000  0.018
+     occupation matrix ns (before diag.):
+       0.886 -0.008  0.000
+      -0.008  0.885  0.000
+       0.000  0.000  0.887
+     ------------------------ ATOM   33 ------------------------
+     Tr[ns( 33)] =   4.28635
+     eigenvalues:
+       0.712  0.713  0.718
+     eigenvectors (columns):
+      -0.955  0.191  0.225
+      -0.211  0.093 -0.973
+       0.207  0.977  0.049
+     occupation matrix ns (before diag.):
+       0.712 -0.001  0.000
+      -0.001  0.718 -0.000
+       0.000 -0.000  0.713
+     ------------------------ ATOM   34 ------------------------
+     Tr[ns( 34)] =   4.25711
+     eigenvalues:
+       0.705  0.708  0.715
+     eigenvectors (columns):
+      -0.332  0.923  0.193
+       0.043 -0.190  0.981
+       0.942  0.334  0.024
+     occupation matrix ns (before diag.):
+       0.708  0.001  0.001
+       0.001  0.715  0.000
+       0.001  0.000  0.706
+     ------------------------ ATOM   35 ------------------------
+     Tr[ns( 35)] =   4.24066
+     eigenvalues:
+       0.703  0.707  0.710
+     eigenvectors (columns):
+       0.845 -0.454 -0.281
+       0.339  0.049  0.940
+       0.413  0.890 -0.196
+     occupation matrix ns (before diag.):
+       0.704 -0.002 -0.001
+      -0.002  0.709 -0.001
+      -0.001 -0.001  0.706
+     ------------------------ ATOM   36 ------------------------
+     Tr[ns( 36)] =   4.28350
+     eigenvalues:
+       0.697  0.714  0.730
+     eigenvectors (columns):
+      -0.042  0.994 -0.096
+      -0.068  0.093  0.993
+       0.997  0.049  0.064
+     occupation matrix ns (before diag.):
+       0.714 -0.002  0.001
+      -0.002  0.730  0.002
+       0.001  0.002  0.697
+     ------------------------ ATOM   37 ------------------------
+     Tr[ns( 37)] =   5.27733
+     eigenvalues:
+       0.874  0.876  0.889
+     eigenvectors (columns):
+       0.773  0.241  0.587
+       0.225  0.761 -0.608
+      -0.594  0.602  0.534
+     occupation matrix ns (before diag.):
+       0.879 -0.005  0.005
+      -0.005  0.880 -0.004
+       0.005 -0.004  0.879
+     ------------------------ ATOM   38 ------------------------
+     Tr[ns( 38)] =   5.27345
+     eigenvalues:
+       0.873  0.875  0.888
+     eigenvectors (columns):
+       0.310  0.767 -0.562
+       0.386 -0.641 -0.663
+       0.869  0.011  0.495
+     occupation matrix ns (before diag.):
+       0.879  0.005 -0.004
+       0.005  0.881 -0.005
+      -0.004 -0.005  0.877
+     ------------------------ ATOM   39 ------------------------
+     Tr[ns( 39)] =   5.28424
+     eigenvalues:
+       0.876  0.877  0.889
+     eigenvectors (columns):
+      -0.719  0.382 -0.580
+      -0.063  0.796  0.602
+      -0.692 -0.469  0.549
+     occupation matrix ns (before diag.):
+       0.881 -0.004 -0.005
+      -0.004  0.881  0.004
+      -0.005  0.004  0.880
+     ------------------------ ATOM   40 ------------------------
+     Tr[ns( 40)] =   5.23837
+     eigenvalues:
+       0.872  0.873  0.875
+     eigenvectors (columns):
+      -0.154  0.826 -0.543
+      -0.132  0.527  0.839
+       0.979  0.201  0.027
+     occupation matrix ns (before diag.):
+       0.873 -0.001  0.000
+      -0.001  0.874  0.000
+       0.000  0.000  0.872
+     ------------------------ ATOM   41 ------------------------
+     Tr[ns( 41)] =   4.28978
+     eigenvalues:
+       0.710  0.716  0.719
+     eigenvectors (columns):
+       0.801  0.550  0.237
+       0.577 -0.815 -0.060
+      -0.160 -0.185  0.970
+     occupation matrix ns (before diag.):
+       0.712 -0.002  0.001
+      -0.002  0.714  0.000
+       0.001  0.000  0.719
+     ------------------------ ATOM   42 ------------------------
+     Tr[ns( 42)] =   4.28813
+     eigenvalues:
+       0.706  0.715  0.723
+     eigenvectors (columns):
+      -0.019 -0.027 -0.999
+      -0.060  0.998 -0.025
+       0.998  0.059 -0.021
+     occupation matrix ns (before diag.):
+       0.723  0.000  0.000
+       0.000  0.715  0.001
+       0.000  0.001  0.706
+     ------------------------ ATOM   43 ------------------------
+     Tr[ns( 43)] =   4.22314
+     eigenvalues:
+       0.699  0.701  0.711
+     eigenvectors (columns):
+      -0.111 -0.247  0.963
+       0.935 -0.354  0.017
+       0.336  0.902  0.270
+     occupation matrix ns (before diag.):
+       0.710  0.000  0.003
+       0.000  0.700 -0.001
+       0.003 -0.001  0.702
+     ------------------------ ATOM   44 ------------------------
+     Tr[ns( 44)] =   4.28625
+     eigenvalues:
+       0.703  0.714  0.726
+     eigenvectors (columns):
+       0.011 -0.999 -0.046
+      -0.016  0.046 -0.999
+       1.000  0.012 -0.016
+     occupation matrix ns (before diag.):
+       0.714  0.001 -0.000
+       0.001  0.726  0.000
+      -0.000  0.000  0.703
+     ------------------------ ATOM   45 ------------------------
+     Tr[ns( 45)] =   5.27702
+     eigenvalues:
+       0.874  0.876  0.888
+     eigenvectors (columns):
+      -0.459  0.639  0.618
+       0.251  0.760 -0.599
+       0.852  0.120  0.510
+     occupation matrix ns (before diag.):
+       0.880 -0.004  0.005
+      -0.004  0.880 -0.004
+       0.005 -0.004  0.878
+     ------------------------ ATOM   46 ------------------------
+     Tr[ns( 46)] =   5.28209
+     eigenvalues:
+       0.874  0.877  0.890
+     eigenvectors (columns):
+       0.196  0.783  0.590
+       0.503 -0.597  0.625
+      -0.842 -0.174  0.511
+     occupation matrix ns (before diag.):
+       0.881  0.004  0.004
+       0.004  0.881  0.005
+       0.004  0.005  0.878
+     ------------------------ ATOM   47 ------------------------
+     Tr[ns( 47)] =   5.31219
+     eigenvalues:
+       0.878  0.884  0.894
+     eigenvectors (columns):
+       0.692 -0.006 -0.722
+       0.722  0.017  0.692
+       0.008 -1.000  0.017
+     occupation matrix ns (before diag.):
+       0.886 -0.008 -0.000
+      -0.008  0.886  0.000
+      -0.000  0.000  0.884
+     ------------------------ ATOM   48 ------------------------
+     Tr[ns( 48)] =   5.27834
+     eigenvalues:
+       0.874  0.876  0.889
+     eigenvectors (columns):
+       0.439  0.593 -0.675
+       0.235 -0.801 -0.551
+       0.867 -0.083  0.491
+     occupation matrix ns (before diag.):
+       0.882  0.005 -0.005
+       0.005  0.880 -0.004
+      -0.005 -0.004  0.878
+     ------------------------ ATOM   49 ------------------------
+     Tr[ns( 49)] =   4.27632
+     eigenvalues:
+       0.705  0.715  0.719
+     eigenvectors (columns):
+       0.146 -0.021  0.989
+      -0.046 -0.999 -0.014
+       0.988 -0.043 -0.147
+     occupation matrix ns (before diag.):
+       0.718  0.000 -0.002
+       0.000  0.715  0.000
+      -0.002  0.000  0.705
+     ------------------------ ATOM   50 ------------------------
+     Tr[ns( 50)] =   4.24909
+     eigenvalues:
+       0.699  0.702  0.724
+     eigenvectors (columns):
+       0.877  0.466 -0.120
+      -0.479  0.869 -0.126
+       0.045  0.168  0.985
+     occupation matrix ns (before diag.):
+       0.700  0.002 -0.003
+       0.002  0.702 -0.003
+      -0.003 -0.003  0.723
+     ------------------------ ATOM   51 ------------------------
+     Tr[ns( 51)] =   4.25765
+     eigenvalues:
+       0.708  0.709  0.712
+     eigenvectors (columns):
+       0.953 -0.302  0.009
+       0.093  0.265 -0.960
+       0.287  0.916  0.280
+     occupation matrix ns (before diag.):
+       0.708 -0.000 -0.000
+      -0.000  0.712 -0.001
+      -0.000 -0.001  0.709
+     ------------------------ ATOM   52 ------------------------
+     Tr[ns( 52)] =   4.30869
+     eigenvalues:
+       0.708  0.721  0.726
+     eigenvectors (columns):
+      -0.998  0.058  0.035
+       0.058  0.998 -0.011
+       0.036  0.009  0.999
+     occupation matrix ns (before diag.):
+       0.708  0.001  0.001
+       0.001  0.721 -0.000
+       0.001 -0.000  0.725
+     ------------------------ ATOM   53 ------------------------
+     Tr[ns( 53)] =   5.27533
+     eigenvalues:
+       0.873  0.876  0.888
+     eigenvectors (columns):
+       0.834  0.179 -0.522
+      -0.506  0.626 -0.594
+       0.220  0.759  0.613
+     occupation matrix ns (before diag.):
+       0.877  0.005 -0.004
+       0.005  0.880 -0.004
+      -0.004 -0.004  0.881
+     ------------------------ ATOM   54 ------------------------
+     Tr[ns( 54)] =   5.35836
+     eigenvalues:
+       0.886  0.897  0.897
+     eigenvectors (columns):
+      -0.678  0.482  0.554
+      -0.565 -0.825  0.026
+       0.470 -0.296  0.832
+     occupation matrix ns (before diag.):
+       0.892 -0.004  0.004
+      -0.004  0.893  0.003
+       0.004  0.003  0.894
+     ------------------------ ATOM   55 ------------------------
+     Tr[ns( 55)] =   5.27116
+     eigenvalues:
+       0.873  0.874  0.889
+     eigenvectors (columns):
+       0.714  0.462 -0.526
+      -0.700  0.442 -0.562
+      -0.027  0.769  0.638
+     occupation matrix ns (before diag.):
+       0.877  0.005 -0.005
+       0.005  0.878 -0.005
+      -0.005 -0.005  0.880
+     ------------------------ ATOM   56 ------------------------
+     Tr[ns( 56)] =   5.31506
+     eigenvalues:
+       0.877  0.887  0.893
+     eigenvectors (columns):
+      -0.714 -0.036 -0.699
+       0.697  0.050 -0.715
+      -0.061  0.998  0.010
+     occupation matrix ns (before diag.):
+       0.885  0.008 -0.000
+       0.008  0.885  0.000
+      -0.000  0.000  0.887
+     ------------------------ ATOM   57 ------------------------
+     Tr[ns( 57)] =   4.23753
+     eigenvalues:
+       0.700  0.706  0.712
+     eigenvectors (columns):
+      -0.155 -0.759 -0.632
+       0.081  0.628 -0.774
+       0.985 -0.171 -0.036
+     occupation matrix ns (before diag.):
+       0.709  0.003  0.001
+       0.003  0.710 -0.000
+       0.001 -0.000  0.700
+     ------------------------ ATOM   58 ------------------------
+     Tr[ns( 58)] =   4.23604
+     eigenvalues:
+       0.697  0.707  0.715
+     eigenvectors (columns):
+      -0.266  0.940  0.212
+      -0.960 -0.278  0.027
+       0.085 -0.197  0.977
+     occupation matrix ns (before diag.):
+       0.706 -0.002  0.002
+      -0.002  0.698  0.001
+       0.002  0.001  0.714
+     ------------------------ ATOM   59 ------------------------
+     Tr[ns( 59)] =   4.24853
+     eigenvalues:
+       0.702  0.708  0.714
+     eigenvectors (columns):
+       0.300 -0.249 -0.921
+      -0.477  0.797 -0.371
+       0.826  0.550  0.121
+     occupation matrix ns (before diag.):
+       0.713  0.003 -0.002
+       0.003  0.707  0.002
+      -0.002  0.002  0.704
+     ------------------------ ATOM   60 ------------------------
+     Tr[ns( 60)] =   4.26426
+     eigenvalues:
+       0.696  0.714  0.722
+     eigenvectors (columns):
+       0.990  0.031 -0.139
+      -0.085  0.911 -0.403
+       0.114  0.410  0.905
+     occupation matrix ns (before diag.):
+       0.697  0.002 -0.003
+       0.002  0.715 -0.003
+      -0.003 -0.003  0.720
+     ------------------------ ATOM   61 ------------------------
+     Tr[ns( 61)] =   5.39289
+     eigenvalues:
+       0.898  0.899  0.900
+     eigenvectors (columns):
+       0.670  0.457  0.585
+      -0.733  0.534  0.422
+      -0.119 -0.712  0.692
+     occupation matrix ns (before diag.):
+       0.899  0.001  0.000
+       0.001  0.899  0.000
+       0.000  0.000  0.899
+     ------------------------ ATOM   62 ------------------------
+     Tr[ns( 62)] =   5.30904
+     eigenvalues:
+       0.877  0.884  0.893
+     eigenvectors (columns):
+       0.158  0.986 -0.059
+       0.735 -0.077  0.673
+      -0.659  0.150  0.737
+     occupation matrix ns (before diag.):
+       0.884 -0.001  0.000
+      -0.001  0.884  0.008
+       0.000  0.008  0.886
+     ------------------------ ATOM   63 ------------------------
+     Tr[ns( 63)] =   5.32034
+     eigenvalues:
+       0.878  0.887  0.895
+     eigenvectors (columns):
+       0.139  0.990 -0.026
+      -0.734  0.085 -0.674
+       0.665 -0.112 -0.739
+     occupation matrix ns (before diag.):
+       0.887  0.001 -0.001
+       0.001  0.886  0.009
+      -0.001  0.009  0.888
+     ------------------------ ATOM   64 ------------------------
+     Tr[ns( 64)] =   5.35426
+     eigenvalues:
+       0.884  0.896  0.897
+     eigenvectors (columns):
+       0.597  0.032 -0.802
+       0.632 -0.634  0.446
+       0.494  0.773  0.398
+     occupation matrix ns (before diag.):
+       0.892 -0.005 -0.004
+      -0.005  0.891 -0.004
+      -0.004 -0.004  0.893
+
+     Number of occupied Hubbard levels =  305.9811
+
+          k = 0.0000 0.0000 0.0000 (294491 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2955 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2770 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2584 -20.2582 -20.2579 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2534 -20.2527 -20.2521 -20.2517
+   -20.2516 -20.2513 -20.2507 -20.2501 -20.2484 -20.2479 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2435 -20.2426 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2079 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2008 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1861 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6862  -7.6847  -7.6831  -7.6823  -7.6817  -7.6787  -7.6777  -7.6762
+    -7.6747  -7.6742  -7.6728  -7.6713  -7.6704  -7.6694  -7.6671  -7.6665
+    -7.6660  -7.6657  -7.6654  -7.6642  -7.6640  -7.6625  -7.6612  -7.6601
+    -7.6593  -7.6584  -7.6582  -7.6573  -7.6570  -7.6564  -7.6554  -7.6544
+    -7.6535  -7.6517  -7.6513  -7.6509  -7.6505  -7.6499  -7.6487  -7.6480
+    -7.6473  -7.6471  -7.6459  -7.6456  -7.6442  -7.6435  -7.6419  -7.6410
+    -7.6402  -7.6388  -7.6378  -7.6367  -7.6364  -7.6358  -7.6344  -7.6342
+    -7.6324  -7.6316  -7.6311  -7.6300  -7.6290  -7.6281  -7.6269  -7.6253
+    -7.6236  -7.6229  -7.6223  -7.6220  -7.6211  -7.6208  -7.6202  -7.6196
+    -7.6196  -7.6183  -7.6175  -7.6166  -7.6153  -7.6140  -7.6132  -7.6128
+    -7.6121  -7.6114  -7.6111  -7.6100  -7.6088  -7.6078  -7.6070  -7.6066
+    -7.6056  -7.6051  -7.6025  -7.6020  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5813  -7.5783  -7.5774  -7.1713  -7.1658  -7.1621  -7.1594
+    -7.1577  -7.1557  -7.1515  -7.1497  -7.1466  -7.1399  -7.1394  -7.1389
+    -7.1368  -7.1364  -7.1339  -7.1296  -7.1290  -7.1281  -7.1262  -7.1234
+    -7.1221  -7.1186  -7.1173  -7.1154  -7.1136  -7.1119  -7.1103  -7.1083
+    -7.1073  -7.1046  -7.1006  -7.0988  -7.0953  -7.0911  -7.0889  -7.0798
+    -7.0708  -7.0698  -7.0680  -7.0622  -7.0599  -7.0558  -7.0542  -7.0530
+    -7.0519  -7.0479  -7.0463  -7.0439  -7.0425  -7.0404  -7.0390  -7.0368
+    -7.0351  -7.0330  -7.0323  -7.0285  -7.0250  -7.0208  -7.0149  -7.0103
+    -3.0902  -2.7403  -2.6967  -2.6250  -2.5951  -2.5715  -2.4787  -2.1047
+    -2.0951  -2.0663  -2.0441  -2.0297  -2.0008  -1.9866  -1.9498  -1.8824
+    -1.8278  -1.7787  -1.7447  -1.7148  -1.5528  -1.5324  -1.5085  -0.6121
+    -0.5562  -0.4464  -0.3711  -0.3704  -0.3670  -0.3589  -0.3458  -0.3372
+    -0.3038  -0.2968  -0.2938  -0.1836  -0.1178  -0.0025   0.1869   0.2676
+     0.2987   0.3019   0.3214   0.3527   0.4578   1.5489   1.5647   1.6011
+     1.6082   1.6339   1.6877   1.7060   1.7398   1.7546   1.7933   1.8345
+     1.8834   3.2192   3.2422   3.2918   3.2997   3.3152   3.3415   3.3669
+     3.3789   3.3864   3.4028   3.4308   3.4446   3.7216   3.7492   3.7658
+     3.7797   3.7888   3.8028   3.8180   3.8375   3.8468   3.8635   3.8697
+     3.8854   3.9941   4.0472   4.1052   4.1525   4.1789   4.2049   4.5415
+     4.5484   4.5551   4.5702   4.5782   4.5837   5.5057   5.5214   5.5315
+     5.5512   5.5608   5.5810   5.5942   5.6137   5.6359   5.6473   5.6643
+     5.6769   5.9591   5.9896   6.0059   6.0129   6.0248   6.0350   6.0620
+     6.0852   6.0862   6.0921   6.1090   6.1182   6.1360   6.1499   6.1620
+     6.1761   6.1941   6.2154   6.2718   6.2993   7.2714   7.2762   7.2833
+     7.7889   8.1643   8.2193   8.2533   8.2993   8.5632   8.6320   8.6517
+     9.0127   9.0326   9.0888   9.1178   9.1521   9.2167   9.4829   9.5054
+     9.5127   9.6657   9.6923   9.7118   9.7427   9.8142   9.8273   9.8608
+     9.9036   9.9157   9.9189   9.9484  10.0049  10.6469  10.6696  10.6772
+    10.6881  10.6922  10.6971  10.8208  10.8300  10.8542  11.2411  11.2539
+    11.2627  11.2707  11.2826  11.2940  11.6892  11.7019  11.7047  11.7300
+    11.7417  11.7490  11.7784  11.8007  12.1447  12.1679  12.1814  12.1958
+    12.2192  12.2481  12.2706  12.2847  12.3001  12.3271  12.3402  12.3715
+    12.3878  12.3925  12.4052  12.4150  12.4326  12.4492  12.4662  12.4817
+    12.4879  12.5072  12.5191  12.5378  12.5427  12.5531  12.5712  12.5938
+    12.6115  12.6201  12.6260  12.6388  12.6488  12.6681  12.6816  12.7052
+    12.8028  12.8285  12.8446  12.8539  12.8578  12.9107  12.9479  12.9516
+    12.9779  12.9874  13.0125  13.0321  13.0529  13.0579  13.0829  13.0982
+    13.1052  13.1225  13.3216  13.3389  13.3631  13.3819  13.4161  13.4236
+    13.4439  13.4884  13.5239  13.5319  13.5403  13.5781  13.8857  14.2434
+    14.3093  14.3370  14.3894  14.4104  14.4190  14.4485  14.4596  14.4694
+    14.5655  14.9773  15.0249  15.0289  15.0541  15.0745  15.0924  15.1016
+    15.1397  15.1672  15.1944  15.2049  15.2238  16.1614  16.1814  16.1880
+    16.2584  16.3328  16.3340  16.3766  16.4040  16.4257  16.4600  16.4792
+    16.4826  16.5064  16.5607  16.6109  16.6251  16.6376  16.6561  16.6972
+    16.7195  16.8364  16.8672  16.8994  16.9507  16.9797  17.0646  17.0744
+    17.1213  17.1918  17.2227  17.2316  17.3033  17.3320  17.3368  17.3525
+    17.3618  17.3883  17.4369  17.4765  17.5404  17.5922  17.6102  17.6221
+    17.6436  17.6544  17.6651  17.6856  17.7099  17.7243  17.7314  17.7474
+
+          k = 0.0000 0.0000-0.5000 (294378 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2955 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2770 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2583 -20.2582 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2535 -20.2527 -20.2521 -20.2516
+   -20.2516 -20.2512 -20.2507 -20.2501 -20.2484 -20.2478 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2119
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1861 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6862  -7.6843  -7.6828  -7.6817  -7.6809  -7.6798  -7.6784  -7.6758
+    -7.6753  -7.6745  -7.6724  -7.6713  -7.6707  -7.6702  -7.6671  -7.6667
+    -7.6662  -7.6655  -7.6653  -7.6640  -7.6639  -7.6625  -7.6615  -7.6603
+    -7.6593  -7.6588  -7.6581  -7.6573  -7.6570  -7.6564  -7.6551  -7.6539
+    -7.6536  -7.6524  -7.6517  -7.6511  -7.6499  -7.6493  -7.6484  -7.6477
+    -7.6473  -7.6468  -7.6463  -7.6451  -7.6442  -7.6437  -7.6410  -7.6403
+    -7.6397  -7.6389  -7.6376  -7.6370  -7.6367  -7.6350  -7.6346  -7.6338
+    -7.6328  -7.6322  -7.6313  -7.6301  -7.6296  -7.6278  -7.6270  -7.6254
+    -7.6238  -7.6231  -7.6225  -7.6219  -7.6215  -7.6207  -7.6199  -7.6197
+    -7.6194  -7.6179  -7.6176  -7.6161  -7.6160  -7.6143  -7.6134  -7.6127
+    -7.6120  -7.6113  -7.6109  -7.6102  -7.6088  -7.6079  -7.6071  -7.6068
+    -7.6055  -7.6051  -7.6025  -7.6019  -7.5996  -7.5968  -7.5935  -7.5927
+    -7.5824  -7.5813  -7.5783  -7.5775  -7.1713  -7.1654  -7.1616  -7.1595
+    -7.1574  -7.1561  -7.1528  -7.1500  -7.1449  -7.1410  -7.1393  -7.1388
+    -7.1374  -7.1368  -7.1328  -7.1303  -7.1281  -7.1279  -7.1257  -7.1244
+    -7.1212  -7.1205  -7.1177  -7.1148  -7.1137  -7.1118  -7.1104  -7.1084
+    -7.1060  -7.1045  -7.1012  -7.0984  -7.0948  -7.0915  -7.0891  -7.0797
+    -7.0692  -7.0689  -7.0660  -7.0623  -7.0595  -7.0567  -7.0563  -7.0531
+    -7.0512  -7.0508  -7.0457  -7.0444  -7.0421  -7.0404  -7.0393  -7.0370
+    -7.0352  -7.0335  -7.0312  -7.0284  -7.0249  -7.0207  -7.0150  -7.0103
+    -3.0253  -2.9761  -2.5689  -2.5349  -2.4974  -2.4699  -2.4458  -2.4264
+    -2.4086  -2.3498  -1.9381  -1.9205  -1.8879  -1.8640  -1.8010  -1.7839
+    -1.7722  -1.7372  -1.7068  -1.6746  -1.2278  -1.1408  -1.1286  -1.1161
+    -1.0571  -1.0342  -1.0178  -1.0032  -0.3382  -0.3350  -0.3316  -0.3225
+    -0.3215  -0.2383  -0.2065  -0.1307   0.6106   0.6517   0.6864   0.7021
+     0.7228   0.7584   0.8010   0.8444   0.8712   0.8762   0.8888   0.9304
+     0.9487   0.9961   0.9992   1.0393   1.3748   1.3988   2.6066   2.6538
+     2.6661   2.7135   2.7229   2.7391   2.7513   2.7749   3.2168   3.2321
+     3.2497   3.2756   3.2789   3.2863   3.2953   3.3032   3.9102   3.9264
+     3.9689   3.9727   4.2837   4.2948   4.3080   4.3180   4.7230   4.7572
+     4.7807   4.7911   4.8001   4.8166   4.8382   4.8423   4.8581   4.8664
+     4.8787   4.8836   4.8935   4.9132   4.9336   4.9428   4.9457   4.9582
+     4.9734   4.9931   5.0129   5.0360   5.0517   5.0649   5.1007   5.1216
+     5.1271   5.1442   5.4037   5.4364   5.9005   5.9242   5.9572   5.9618
+     5.9805   5.9823   6.0012   6.0136   6.0761   6.0957   6.1169   6.1289
+     6.1606   6.1703   6.1932   6.2307   6.6312   6.6410   6.6679   6.6834
+     8.6401   8.7553   9.0346   9.1209   9.1321   9.1646   9.2229   9.2379
+     9.2438   9.2752   9.2937   9.3294   9.5151   9.5663   9.6319   9.6835
+     9.7403   9.7921   9.8124   9.9016   9.9239   9.9307  10.0029  10.0192
+    10.0527  10.0908  10.2807  10.2958  10.2978  10.3293  10.3931  10.4171
+    10.4331  10.4470  10.4580  10.4775  10.4894  10.5086  10.5475  10.5907
+    10.8745  10.8793  10.8992  10.9178  10.9526  10.9629  10.9831  11.0010
+    11.6241  11.6503  11.6577  11.6774  11.6904  11.7094  11.7134  11.7185
+    11.7312  11.7320  11.7472  11.8244  11.9773  11.9958  12.0048  12.0215
+    12.0365  12.0583  12.0717  12.1024  12.1813  12.1976  12.2189  12.2721
+    12.2846  12.3110  12.3305  12.3733  12.4058  12.4477  12.4514  12.4565
+    12.4909  12.5101  12.5508  12.5655  12.5692  12.5799  12.5949  12.6059
+    12.6078  12.6135  12.6279  12.6492  13.0748  13.1008  13.1189  13.1605
+    13.1748  13.1873  13.1992  13.2433  14.0589  14.0792  14.0907  14.1104
+    14.1743  14.1888  14.1994  14.2150  14.4838  14.5139  14.5238  14.5465
+    14.5874  14.6158  14.6405  14.6456  14.7219  14.7397  14.7492  14.7743
+    14.7853  14.7901  14.8059  14.8162  14.8502  14.8608  14.9774  15.0099
+    15.0962  15.0996  15.1175  15.1520  15.1825  15.2036  15.2123  15.2254
+    15.2564  15.3051  15.3239  15.3554  15.4447  15.4657  15.4980  15.5236
+    15.5281  15.5971  15.6232  15.6841  15.8415  15.8745  15.9000  15.9225
+    15.9318  15.9598  15.9739  16.0055  16.0447  16.0726  16.0784  16.1133
+    16.1268  16.1449  16.1596  16.1700  16.1860  16.1928  16.6024  16.6041
+    16.6490  16.6924  16.7082  16.7433  16.7764  16.7905  16.8419  16.8830
+    16.8976  16.9233  16.9340  16.9528  16.9730  16.9947  17.0078  17.0200
+    17.1275  17.1568  17.1745  17.1976  17.2298  17.2545  17.2686  17.3011
+
+          k = 0.0000-0.5000-0.5000 (294412 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2955 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2770 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2635 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2584 -20.2581 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2535 -20.2527 -20.2521 -20.2516
+   -20.2516 -20.2512 -20.2507 -20.2501 -20.2484 -20.2479 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1861 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6860  -7.6843  -7.6828  -7.6816  -7.6810  -7.6798  -7.6785  -7.6759
+    -7.6751  -7.6744  -7.6723  -7.6713  -7.6710  -7.6702  -7.6671  -7.6668
+    -7.6663  -7.6659  -7.6655  -7.6642  -7.6638  -7.6627  -7.6616  -7.6608
+    -7.6593  -7.6589  -7.6582  -7.6574  -7.6572  -7.6553  -7.6551  -7.6540
+    -7.6535  -7.6523  -7.6517  -7.6510  -7.6498  -7.6491  -7.6484  -7.6476
+    -7.6470  -7.6466  -7.6462  -7.6448  -7.6445  -7.6436  -7.6414  -7.6404
+    -7.6396  -7.6388  -7.6376  -7.6370  -7.6365  -7.6353  -7.6343  -7.6334
+    -7.6326  -7.6324  -7.6313  -7.6297  -7.6291  -7.6282  -7.6269  -7.6256
+    -7.6244  -7.6232  -7.6224  -7.6217  -7.6212  -7.6206  -7.6202  -7.6200
+    -7.6197  -7.6181  -7.6171  -7.6165  -7.6157  -7.6144  -7.6134  -7.6133
+    -7.6119  -7.6113  -7.6109  -7.6102  -7.6088  -7.6078  -7.6071  -7.6068
+    -7.6054  -7.6051  -7.6025  -7.6019  -7.5996  -7.5968  -7.5935  -7.5927
+    -7.5824  -7.5814  -7.5783  -7.5775  -7.1714  -7.1655  -7.1616  -7.1597
+    -7.1573  -7.1561  -7.1530  -7.1501  -7.1449  -7.1411  -7.1393  -7.1387
+    -7.1374  -7.1364  -7.1329  -7.1303  -7.1282  -7.1279  -7.1254  -7.1242
+    -7.1211  -7.1205  -7.1175  -7.1149  -7.1139  -7.1117  -7.1104  -7.1083
+    -7.1060  -7.1044  -7.1014  -7.0983  -7.0950  -7.0916  -7.0891  -7.0799
+    -7.0686  -7.0681  -7.0649  -7.0621  -7.0599  -7.0577  -7.0560  -7.0529
+    -7.0516  -7.0512  -7.0457  -7.0445  -7.0422  -7.0405  -7.0393  -7.0372
+    -7.0353  -7.0335  -7.0313  -7.0284  -7.0249  -7.0207  -7.0150  -7.0103
+    -2.9760  -2.9337  -2.8336  -2.7568  -2.4243  -2.4006  -2.3964  -2.3358
+    -2.2927  -2.2711  -2.1797  -2.1532  -1.7115  -1.6852  -1.6614  -1.6065
+    -1.5583  -1.5055  -1.4514  -1.4165  -1.3937  -1.3518  -1.3213  -1.2868
+    -1.2530  -1.1619  -1.0971  -1.0833  -0.7024  -0.6432  -0.5723  -0.5496
+     0.0391   0.0827   0.1786   0.3075   0.4426   0.4623   0.4725   0.5066
+     0.5551   0.5884   0.6201   0.6458   1.0842   1.1014   1.1558   1.1789
+     1.2235   1.2424   1.2906   1.3337   1.8259   1.8422   1.8579   1.9037
+     1.9159   1.9480   1.9621   1.9925   3.1987   3.2073   3.2630   3.2861
+     3.8812   3.8987   3.9178   3.9225   3.9949   4.0094   4.0277   4.0324
+     4.0695   4.0948   4.1170   4.1434   4.1685   4.1777   4.1929   4.2175
+     4.2365   4.2529   4.3040   4.3491   4.7293   4.7494   4.7846   4.8120
+     4.8386   4.8498   4.8855   4.8933   4.9505   4.9707   5.0465   5.0562
+     5.3091   5.3254   5.3318   5.3437   5.3821   5.3913   5.4013   5.4257
+     5.4353   5.4608   5.4814   5.5079   5.5857   5.6027   5.6726   5.6741
+     5.7445   5.7824   5.8131   5.8394   5.8512   5.8887   5.9106   5.9402
+     5.9714   5.9848   6.0175   6.0322   6.9079   6.9687   7.0450   7.0845
+     9.0312   9.1313   9.1793   9.1871   9.2024   9.2235   9.2353   9.2774
+     9.3648   9.3919   9.4030   9.4253   9.4390   9.4816   9.5061   9.5783
+     9.6056   9.6543   9.6709   9.7270   9.7910   9.8378   9.8663   9.8994
+     9.9482   9.9669   9.9822  10.0864  10.1294  10.1404  10.1962  10.2121
+    10.6051  10.6178  10.6306  10.6462  10.6632  10.6900  10.7044  10.7203
+    11.1115  11.1344  11.1730  11.2023  11.2097  11.2481  11.2561  11.2638
+    11.2891  11.3093  11.3196  11.3295  11.3468  11.3492  11.3905  11.4154
+    11.4222  11.4525  11.4705  11.4859  11.5304  11.5615  11.5713  11.6113
+    11.7274  11.7391  11.8267  11.8488  12.2836  12.3360  12.3722  12.4268
+    12.4392  12.4684  12.4876  12.5002  12.5675  12.5906  12.6231  12.6481
+    13.0014  13.0418  13.0558  13.0834  13.1098  13.1207  13.1285  13.1449
+    13.1599  13.1662  13.1965  13.2008  13.2057  13.2089  13.2486  13.2606
+    13.2836  13.2976  13.3197  13.3310  13.3412  13.3879  13.4470  13.4897
+    14.1717  14.2016  14.2134  14.2457  14.2673  14.2890  14.3346  14.3611
+    14.3846  14.4018  14.4792  14.5095  14.6187  14.6515  14.6561  14.6693
+    14.8999  14.9204  14.9541  14.9724  14.9830  14.9969  15.0076  15.0245
+    15.0471  15.0648  15.0904  15.0984  15.1761  15.1863  15.2043  15.2261
+    15.2567  15.2665  15.2807  15.3151  15.3776  15.4200  15.5181  15.5339
+    15.5744  15.6029  15.6508  15.6641  15.6784  15.6829  15.7371  15.7630
+    15.7922  15.8228  15.8604  15.8828  15.8853  15.8994  15.9226  15.9796
+    16.1750  16.2228  16.2311  16.3528  16.3838  16.4288  16.5122  16.5669
+    16.6758  16.7144  16.7315  16.7544  16.7761  16.8018  16.8273  16.8531
+    16.8810  16.8960  16.9462  16.9753  17.0848  17.1210  17.1380  17.1836
+    17.1900  17.2382  17.2488  17.2808  17.3452  17.4070  17.4296  17.4611
+
+          k =-0.5000-0.5000-0.5000 (294696 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2954 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2771 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2584 -20.2582 -20.2578 -20.2570 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2535 -20.2527 -20.2521 -20.2516
+   -20.2515 -20.2512 -20.2509 -20.2500 -20.2484 -20.2478 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2193 -20.2193 -20.2185
+   -20.2176 -20.2150 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1862 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1551 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6859  -7.6842  -7.6829  -7.6814  -7.6811  -7.6798  -7.6785  -7.6760
+    -7.6751  -7.6744  -7.6725  -7.6716  -7.6711  -7.6699  -7.6671  -7.6669
+    -7.6662  -7.6660  -7.6652  -7.6647  -7.6643  -7.6629  -7.6614  -7.6607
+    -7.6590  -7.6585  -7.6583  -7.6580  -7.6574  -7.6561  -7.6552  -7.6540
+    -7.6529  -7.6519  -7.6512  -7.6507  -7.6498  -7.6492  -7.6484  -7.6482
+    -7.6468  -7.6466  -7.6461  -7.6446  -7.6430  -7.6426  -7.6418  -7.6405
+    -7.6394  -7.6390  -7.6374  -7.6373  -7.6367  -7.6353  -7.6344  -7.6334
+    -7.6326  -7.6321  -7.6314  -7.6297  -7.6293  -7.6283  -7.6269  -7.6254
+    -7.6241  -7.6231  -7.6221  -7.6214  -7.6211  -7.6211  -7.6205  -7.6202
+    -7.6199  -7.6180  -7.6175  -7.6165  -7.6158  -7.6140  -7.6138  -7.6130
+    -7.6119  -7.6118  -7.6105  -7.6100  -7.6085  -7.6083  -7.6073  -7.6069
+    -7.6067  -7.6048  -7.6023  -7.6016  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5814  -7.5783  -7.5775  -7.1713  -7.1653  -7.1617  -7.1598
+    -7.1571  -7.1563  -7.1524  -7.1500  -7.1469  -7.1402  -7.1394  -7.1383
+    -7.1380  -7.1364  -7.1336  -7.1311  -7.1292  -7.1255  -7.1248  -7.1239
+    -7.1216  -7.1209  -7.1167  -7.1156  -7.1131  -7.1118  -7.1107  -7.1088
+    -7.1069  -7.1055  -7.1001  -7.0962  -7.0955  -7.0905  -7.0867  -7.0836
+    -7.0681  -7.0677  -7.0636  -7.0625  -7.0587  -7.0576  -7.0564  -7.0540
+    -7.0518  -7.0492  -7.0469  -7.0446  -7.0426  -7.0412  -7.0402  -7.0368
+    -7.0356  -7.0335  -7.0319  -7.0284  -7.0241  -7.0207  -7.0149  -7.0103
+    -2.8954  -2.8591  -2.8069  -2.7784  -2.7190  -2.7099  -2.6351  -2.5360
+    -1.6674  -1.6471  -1.6418  -1.6363  -1.6334  -1.6186  -1.6017  -1.5950
+    -1.5864  -1.5810  -1.5652  -1.5601  -1.4889  -1.4237  -1.3389  -1.2981
+    -1.2432  -1.2123  -1.1763  -1.1688  -1.1587  -1.1522  -1.1423  -1.1259
+     0.6864   0.7048   0.7101   0.7210   0.7291   0.7337   0.7465   0.7551
+     0.7616   0.7773   0.7849   0.8008   0.8083   0.8566   0.9003   0.9241
+     0.9890   1.0004   1.0242   1.0358   1.0694   1.0768   1.1046   1.1209
+     3.1307   3.1550   3.1624   3.1914   3.2143   3.2260   3.2583   3.2917
+     3.8254   3.8481   3.8672   3.8869   3.8982   3.9118   3.9263   3.9298
+     3.9382   3.9494   3.9644   3.9707   3.9805   3.9867   4.0100   4.0195
+     4.0382   4.0478   4.0505   4.0586   4.0808   4.0978   4.1110   4.1409
+     5.0621   5.0921   5.1059   5.1249   5.1294   5.1609   5.1659   5.1697
+     5.1903   5.2001   5.2222   5.2369   5.2410   5.2612   5.2649   5.2978
+     5.2997   5.3114   5.3292   5.3407   5.3473   5.3641   5.3914   5.3959
+     6.4936   6.5049   6.5101   6.5341   6.5549   6.5775   6.5883   6.6033
+     6.6258   6.6511   6.6534   6.6610   6.6736   6.6953   6.7207   6.7518
+     8.4095   8.4315   8.5467   8.5486   8.6065   8.6372   8.7369   8.8194
+     9.2582   9.3027   9.3155   9.3286   9.3569   9.3922   9.4037   9.4246
+     9.4488   9.4552   9.4885   9.5049   9.5176   9.5389   9.5757   9.5893
+     9.5960   9.6271   9.6517   9.6644   9.7018   9.7113   9.7439   9.8154
+    11.4343  11.4424  11.4561  11.4827  11.4866  11.5134  11.5217  11.5397
+    11.5630  11.5725  11.5822  11.5901  11.6047  11.6206  11.6293  11.6345
+    11.6462  11.6592  11.6686  11.6824  11.7002  11.7087  11.7324  11.7500
+    11.7531  11.7741  11.7802  11.8023  11.8162  11.8206  11.8350  11.8406
+    11.8588  11.8748  11.8874  11.8931  11.9339  11.9458  11.9701  12.0038
+    12.7569  12.8279  12.8659  12.8758  12.9338  12.9498  13.0105  13.0206
+    13.0440  13.0605  13.0729  13.0787  13.0864  13.1046  13.1167  13.1334
+    13.1343  13.1440  13.1490  13.1705  13.1768  13.1906  13.2081  13.2313
+    13.2486  13.2881  13.3040  13.3349  13.3453  13.3646  13.3909  13.4109
+    13.5446  13.5877  13.5990  13.6306  13.6561  13.6646  13.6815  13.6864
+    13.7094  13.7175  13.7460  13.7504  13.7595  13.7717  13.7798  13.7971
+    13.8105  13.8386  13.8537  13.8615  13.8828  13.9217  13.9245  13.9588
+    15.1003  15.1182  15.1408  15.1514  15.1710  15.1914  15.2042  15.2231
+    15.4990  15.5109  15.5334  15.5505  15.5589  15.5674  15.5742  15.5808
+    15.5952  15.6114  15.6216  15.6327  15.6459  15.6678  15.6693  15.6973
+    16.6624  16.6838  16.7074  16.7493  16.7557  16.7679  16.7848  16.7955
+    16.8020  16.8154  16.8306  16.8496  16.8652  16.9004  16.9209  16.9373
+    16.9552  16.9728  16.9957  16.9991  17.0380  17.0656  17.0769  17.1062
+    17.4783  17.4866  17.5030  17.5351  17.5632  17.5669  17.5870  17.6260
+    17.7556  17.7701  17.8003  17.8160  17.8284  17.8347  17.8546  17.8683
+
+          k =-0.5000 0.0000 0.0000 (294378 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2954 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2771 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2584 -20.2582 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2534 -20.2528 -20.2520 -20.2517
+   -20.2514 -20.2513 -20.2509 -20.2500 -20.2484 -20.2478 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2312 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2079 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2008 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1940 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1862 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6858  -7.6843  -7.6831  -7.6824  -7.6814  -7.6789  -7.6781  -7.6763
+    -7.6747  -7.6744  -7.6725  -7.6718  -7.6702  -7.6699  -7.6669  -7.6667
+    -7.6662  -7.6660  -7.6650  -7.6643  -7.6639  -7.6628  -7.6611  -7.6602
+    -7.6592  -7.6584  -7.6581  -7.6576  -7.6570  -7.6567  -7.6556  -7.6545
+    -7.6529  -7.6518  -7.6514  -7.6510  -7.6505  -7.6493  -7.6489  -7.6484
+    -7.6470  -7.6468  -7.6462  -7.6449  -7.6435  -7.6430  -7.6419  -7.6406
+    -7.6396  -7.6393  -7.6383  -7.6368  -7.6360  -7.6355  -7.6352  -7.6338
+    -7.6322  -7.6314  -7.6312  -7.6296  -7.6291  -7.6285  -7.6268  -7.6251
+    -7.6236  -7.6232  -7.6229  -7.6216  -7.6208  -7.6205  -7.6201  -7.6200
+    -7.6195  -7.6185  -7.6183  -7.6165  -7.6152  -7.6140  -7.6136  -7.6125
+    -7.6121  -7.6114  -7.6108  -7.6102  -7.6090  -7.6083  -7.6069  -7.6068
+    -7.6063  -7.6047  -7.6024  -7.6017  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5813  -7.5783  -7.5774  -7.1712  -7.1652  -7.1621  -7.1594
+    -7.1575  -7.1560  -7.1523  -7.1496  -7.1467  -7.1397  -7.1392  -7.1383
+    -7.1370  -7.1365  -7.1341  -7.1324  -7.1288  -7.1258  -7.1255  -7.1243
+    -7.1221  -7.1191  -7.1161  -7.1148  -7.1137  -7.1116  -7.1110  -7.1085
+    -7.1073  -7.1054  -7.1021  -7.0988  -7.0944  -7.0904  -7.0852  -7.0825
+    -7.0697  -7.0695  -7.0645  -7.0638  -7.0603  -7.0557  -7.0554  -7.0535
+    -7.0518  -7.0486  -7.0457  -7.0447  -7.0427  -7.0407  -7.0386  -7.0379
+    -7.0354  -7.0330  -7.0322  -7.0285  -7.0237  -7.0208  -7.0152  -7.0104
+    -3.0168  -2.9831  -2.5845  -2.5781  -2.5421  -2.4522  -2.4292  -2.3988
+    -2.3224  -2.3054  -2.0308  -1.9480  -1.9191  -1.8866  -1.8599  -1.7739
+    -1.7563  -1.7495  -1.6121  -1.5964  -1.2604  -1.2429  -1.1807  -1.0858
+    -1.0670  -1.0278  -0.9556  -0.9392  -0.3346  -0.3332  -0.3293  -0.3247
+    -0.3189  -0.2255  -0.2150  -0.1173   0.5918   0.5934   0.6467   0.7032
+     0.7565   0.7702   0.8264   0.8303   0.8559   0.8772   0.8941   0.9179
+     0.9680   0.9875   1.0008   1.0520   1.3904   1.3997   2.6110   2.6301
+     2.6670   2.6931   2.7100   2.7328   2.7830   2.8026   3.2229   3.2383
+     3.2542   3.2647   3.2769   3.2836   3.3036   3.3159   3.9136   3.9367
+     3.9511   3.9747   4.2874   4.2928   4.3045   4.3064   4.7431   4.7586
+     4.7838   4.8072   4.8081   4.8128   4.8222   4.8344   4.8506   4.8512
+     4.8554   4.8686   4.8800   4.8988   4.9114   4.9340   4.9456   4.9539
+     4.9825   5.0031   5.0274   5.0339   5.0472   5.0766   5.1003   5.1137
+     5.1553   5.1712   5.4015   5.4284   5.9389   5.9438   5.9479   5.9676
+     5.9827   5.9916   5.9999   6.0116   6.0677   6.1027   6.1095   6.1365
+     6.1569   6.1731   6.1823   6.2028   6.6340   6.6490   6.6651   6.6820
+     8.6502   8.7370   9.0377   9.1097   9.1244   9.1601   9.1978   9.2148
+     9.2411   9.2784   9.3588   9.4099   9.5333   9.5642   9.5963   9.6502
+     9.6885   9.7638   9.7749   9.8971   9.9374   9.9584   9.9886  10.0082
+    10.0818  10.1554  10.2651  10.2892  10.3016  10.3211  10.3660  10.3707
+    10.4174  10.4205  10.4995  10.5172  10.5301  10.5455  10.5549  10.5589
+    10.8571  10.9033  10.9066  10.9317  10.9423  10.9565  10.9727  11.0098
+    11.6341  11.6452  11.6601  11.6748  11.6792  11.6901  11.7079  11.7226
+    11.7294  11.7548  11.7890  11.8364  11.9702  12.0082  12.0281  12.0360
+    12.0541  12.0696  12.0799  12.1123  12.1612  12.1860  12.2122  12.2315
+    12.2631  12.2776  12.2945  12.3318  12.3925  12.4037  12.4146  12.4550
+    12.4741  12.5120  12.5377  12.5624  12.5784  12.5907  12.5922  12.6152
+    12.6304  12.6467  12.6508  12.6666  13.0499  13.0930  13.1008  13.1574
+    13.2137  13.2190  13.2571  13.2966  14.0498  14.0975  14.1214  14.1351
+    14.1502  14.1730  14.2036  14.2314  14.3981  14.4318  14.5163  14.5205
+    14.5532  14.6254  14.6288  14.6694  14.6882  14.7281  14.7512  14.7680
+    14.7799  14.7826  14.7921  14.8180  14.8330  14.8410  15.0736  15.1051
+    15.1183  15.1267  15.1397  15.1703  15.1796  15.1939  15.2233  15.2462
+    15.2545  15.2737  15.3093  15.3550  15.4505  15.5000  15.5078  15.5485
+    15.5633  15.5969  15.6267  15.6867  15.8284  15.8437  15.8579  15.9103
+    15.9191  15.9446  15.9716  16.0187  16.0582  16.0796  16.0951  16.1153
+    16.1299  16.1414  16.1587  16.1636  16.1773  16.1901  16.5764  16.6015
+    16.6494  16.6689  16.6977  16.7245  16.7784  16.7893  16.8134  16.8399
+    16.8681  16.8929  16.9104  16.9183  16.9483  16.9904  17.0191  17.0243
+    17.1413  17.1697  17.2368  17.2526  17.2685  17.2882  17.2946  17.3354
+
+          k = 0.0000-0.5000 0.0000 (294378 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2955 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2770 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2591 -20.2588 -20.2583 -20.2582 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2534 -20.2527 -20.2521 -20.2517
+   -20.2516 -20.2513 -20.2507 -20.2501 -20.2484 -20.2479 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2435 -20.2426 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2141 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1861 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6860  -7.6847  -7.6830  -7.6819  -7.6816  -7.6790  -7.6776  -7.6759
+    -7.6753  -7.6743  -7.6726  -7.6713  -7.6706  -7.6694  -7.6671  -7.6668
+    -7.6663  -7.6657  -7.6655  -7.6643  -7.6640  -7.6628  -7.6613  -7.6607
+    -7.6589  -7.6585  -7.6583  -7.6574  -7.6570  -7.6561  -7.6547  -7.6544
+    -7.6534  -7.6517  -7.6514  -7.6511  -7.6502  -7.6497  -7.6486  -7.6479
+    -7.6471  -7.6470  -7.6458  -7.6449  -7.6445  -7.6433  -7.6423  -7.6408
+    -7.6405  -7.6387  -7.6376  -7.6368  -7.6364  -7.6359  -7.6345  -7.6340
+    -7.6322  -7.6314  -7.6308  -7.6299  -7.6294  -7.6278  -7.6268  -7.6253
+    -7.6239  -7.6234  -7.6224  -7.6214  -7.6212  -7.6205  -7.6201  -7.6199
+    -7.6197  -7.6190  -7.6173  -7.6164  -7.6156  -7.6143  -7.6131  -7.6128
+    -7.6125  -7.6114  -7.6110  -7.6100  -7.6087  -7.6077  -7.6070  -7.6066
+    -7.6055  -7.6051  -7.6025  -7.6020  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5814  -7.5783  -7.5775  -7.1713  -7.1659  -7.1621  -7.1594
+    -7.1577  -7.1559  -7.1515  -7.1498  -7.1467  -7.1402  -7.1392  -7.1388
+    -7.1370  -7.1357  -7.1340  -7.1299  -7.1288  -7.1280  -7.1263  -7.1232
+    -7.1220  -7.1184  -7.1170  -7.1155  -7.1138  -7.1119  -7.1103  -7.1083
+    -7.1073  -7.1046  -7.1007  -7.0990  -7.0952  -7.0913  -7.0889  -7.0800
+    -7.0700  -7.0686  -7.0665  -7.0623  -7.0619  -7.0559  -7.0538  -7.0533
+    -7.0522  -7.0480  -7.0463  -7.0439  -7.0425  -7.0406  -7.0392  -7.0370
+    -7.0352  -7.0330  -7.0324  -7.0285  -7.0249  -7.0207  -7.0149  -7.0103
+    -3.0573  -2.9242  -2.5946  -2.5597  -2.5005  -2.4884  -2.4599  -2.4367
+    -2.3383  -2.3017  -2.0009  -1.9397  -1.9130  -1.8886  -1.8781  -1.7791
+    -1.7283  -1.7004  -1.6678  -1.5743  -1.2469  -1.1836  -1.1391  -1.1141
+    -1.0647  -1.0476  -0.9788  -0.9759  -0.4345  -0.3497  -0.3430  -0.3397
+    -0.3139  -0.3059  -0.2104   0.0832   0.5974   0.6410   0.7015   0.7156
+     0.7221   0.7595   0.7791   0.8199   0.8529   0.8699   0.9121   0.9257
+     0.9813   0.9979   1.0173   1.0218   1.3549   1.3748   2.5957   2.6243
+     2.6532   2.6710   2.7070   2.7328   2.8038   2.8453   3.1956   3.2309
+     3.2584   3.2632   3.2801   3.2821   3.3072   3.3371   3.8762   3.8871
+     3.9921   4.0308   4.2774   4.2899   4.3292   4.3325   4.6989   4.7343
+     4.7453   4.7916   4.8077   4.8225   4.8310   4.8421   4.8572   4.8668
+     4.8702   4.8981   4.9038   4.9281   4.9524   4.9540   4.9632   4.9735
+     4.9923   5.0017   5.0188   5.0348   5.0659   5.0691   5.0832   5.1070
+     5.1133   5.1242   5.3623   5.4536   5.9089   5.9270   5.9375   5.9406
+     5.9504   5.9892   6.0089   6.0224   6.0585   6.0801   6.0877   6.1143
+     6.1405   6.1599   6.2714   6.2856   6.5935   6.5959   6.7046   6.7197
+     8.5532   8.7364   9.0094   9.0330   9.1088   9.1204   9.1594   9.2238
+     9.2531   9.3158   9.4458   9.5557   9.5735   9.6223   9.6816   9.6867
+     9.7401   9.7892   9.8624   9.8756   9.9035   9.9261   9.9836  10.0046
+    10.0262  10.0371  10.2620  10.2956  10.3087  10.3354  10.3571  10.3968
+    10.4132  10.4410  10.4659  10.4766  10.4974  10.5310  10.5470  10.6188
+    10.8402  10.8722  10.9012  10.9343  10.9705  10.9761  10.9902  11.0184
+    11.5686  11.6000  11.6217  11.6400  11.6923  11.7075  11.7132  11.7439
+    11.7566  11.7970  11.7997  11.8338  11.9577  11.9782  12.0017  12.0117
+    12.0761  12.0841  12.0911  12.1097  12.1277  12.1566  12.1605  12.1959
+    12.2192  12.2578  12.2773  12.3423  12.3541  12.3980  12.4118  12.4240
+    12.4927  12.5033  12.5511  12.5663  12.5785  12.5836  12.6043  12.6166
+    12.6432  12.6726  12.6794  12.7033  13.0125  13.0498  13.0735  13.0917
+    13.2335  13.2550  13.3249  13.3619  14.0772  14.0951  14.1414  14.1480
+    14.1688  14.1959  14.2108  14.2862  14.4125  14.4545  14.4779  14.5163
+    14.5935  14.6316  14.6609  14.6870  14.7033  14.7529  14.7631  14.7936
+    14.8119  14.8159  14.8280  14.8566  14.8622  14.8806  14.9891  15.0217
+    15.0588  15.1109  15.1228  15.1520  15.1692  15.2003  15.2158  15.2449
+    15.2802  15.3029  15.3414  15.4058  15.4178  15.4245  15.4864  15.5167
+    15.5862  15.5895  15.6270  15.6473  15.7697  15.7863  15.8777  15.9035
+    15.9721  15.9867  16.0281  16.0316  16.0585  16.0691  16.0847  16.1081
+    16.1182  16.1626  16.1728  16.1763  16.1919  16.2072  16.5698  16.6080
+    16.6126  16.6781  16.6969  16.7299  16.7452  16.7592  16.8121  16.8627
+    16.8926  16.9119  16.9316  16.9407  16.9636  16.9903  17.0157  17.0256
+    17.1098  17.1240  17.1819  17.1964  17.2554  17.2880  17.3001  17.3243
+
+          k =-0.5000 0.0000 0.5000 (294412 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2954 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2771 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2590 -20.2588 -20.2583 -20.2582 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2535 -20.2527 -20.2520 -20.2516
+   -20.2515 -20.2512 -20.2509 -20.2500 -20.2484 -20.2478 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2312 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2151 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1940 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1862 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1550 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6858  -7.6842  -7.6829  -7.6815  -7.6810  -7.6799  -7.6785  -7.6759
+    -7.6753  -7.6748  -7.6727  -7.6714  -7.6705  -7.6700  -7.6669  -7.6669
+    -7.6660  -7.6659  -7.6651  -7.6645  -7.6641  -7.6627  -7.6613  -7.6599
+    -7.6593  -7.6585  -7.6582  -7.6580  -7.6573  -7.6569  -7.6553  -7.6543
+    -7.6529  -7.6520  -7.6512  -7.6507  -7.6499  -7.6494  -7.6486  -7.6482
+    -7.6472  -7.6467  -7.6463  -7.6446  -7.6431  -7.6427  -7.6415  -7.6405
+    -7.6395  -7.6388  -7.6376  -7.6372  -7.6367  -7.6353  -7.6345  -7.6336
+    -7.6327  -7.6322  -7.6312  -7.6300  -7.6297  -7.6278  -7.6269  -7.6253
+    -7.6235  -7.6232  -7.6228  -7.6218  -7.6212  -7.6210  -7.6201  -7.6199
+    -7.6194  -7.6185  -7.6174  -7.6163  -7.6159  -7.6141  -7.6137  -7.6125
+    -7.6120  -7.6116  -7.6106  -7.6100  -7.6085  -7.6083  -7.6073  -7.6069
+    -7.6067  -7.6048  -7.6023  -7.6016  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5813  -7.5783  -7.5775  -7.1713  -7.1652  -7.1616  -7.1597
+    -7.1571  -7.1563  -7.1522  -7.1500  -7.1467  -7.1400  -7.1395  -7.1384
+    -7.1381  -7.1366  -7.1336  -7.1311  -7.1292  -7.1253  -7.1249  -7.1245
+    -7.1217  -7.1211  -7.1169  -7.1152  -7.1130  -7.1121  -7.1107  -7.1088
+    -7.1071  -7.1055  -7.1000  -7.0962  -7.0952  -7.0903  -7.0867  -7.0835
+    -7.0687  -7.0682  -7.0643  -7.0630  -7.0588  -7.0568  -7.0562  -7.0541
+    -7.0514  -7.0493  -7.0467  -7.0446  -7.0425  -7.0408  -7.0402  -7.0368
+    -7.0355  -7.0334  -7.0319  -7.0284  -7.0241  -7.0208  -7.0149  -7.0103
+    -2.9599  -2.9019  -2.8650  -2.8126  -2.4301  -2.4167  -2.4112  -2.2760
+    -2.2693  -2.1899  -2.1617  -2.1398  -1.7308  -1.7034  -1.6957  -1.6541
+    -1.6256  -1.5853  -1.5099  -1.4492  -1.4101  -1.3568  -1.3407  -1.1894
+    -1.1677  -1.0976  -1.0766  -1.0418  -0.6788  -0.6253  -0.5996  -0.5686
+     0.0636   0.1360   0.2105   0.2739   0.4183   0.4494   0.4606   0.4864
+     0.5243   0.5699   0.5915   0.6278   1.0853   1.1173   1.1224   1.2147
+     1.2351   1.2714   1.3065   1.3468   1.8416   1.8685   1.8781   1.8895
+     1.9034   1.9247   1.9264   1.9560   3.2007   3.2318   3.2609   3.2893
+     3.8974   3.9210   3.9280   3.9587   3.9696   3.9961   4.0090   4.0286
+     4.1044   4.1116   4.1136   4.1555   4.1628   4.1852   4.1923   4.2219
+     4.2382   4.2700   4.2735   4.3116   4.7137   4.7363   4.7639   4.8130
+     4.8423   4.8691   4.8797   4.9275   4.9383   4.9822   5.0247   5.0512
+     5.3311   5.3444   5.3487   5.3639   5.3737   5.3796   5.3986   5.4007
+     5.4495   5.4562   5.5114   5.5316   5.5607   5.5695   5.6189   5.6414
+     5.7463   5.7848   5.7971   5.8130   5.8690   5.9025   5.9193   5.9544
+     5.9620   5.9744   6.0359   6.0419   6.9475   6.9874   7.0129   7.0636
+     9.0348   9.0596   9.0955   9.1636   9.1756   9.1822   9.2330   9.2756
+     9.3294   9.3371   9.3721   9.4831   9.5265   9.5662   9.6267   9.6374
+     9.6901   9.7124   9.7298   9.7435   9.7692   9.8184   9.8379   9.8587
+     9.9738   9.9792  10.0140  10.0931  10.1105  10.1215  10.1772  10.1883
+    10.6264  10.6333  10.6441  10.6526  10.6613  10.6729  10.6857  10.6979
+    11.1206  11.1470  11.1687  11.1889  11.2139  11.2370  11.2451  11.2677
+    11.2714  11.2875  11.3120  11.3264  11.3603  11.3880  11.3969  11.4152
+    11.4301  11.4556  11.4743  11.4805  11.5094  11.5123  11.5373  11.5472
+    11.7107  11.7514  11.7856  11.8521  12.3227  12.3541  12.3785  12.4141
+    12.4401  12.4571  12.4981  12.5198  12.5265  12.5486  12.5951  12.6043
+    12.9881  13.0017  13.0370  13.0439  13.0622  13.0700  13.0887  13.1083
+    13.1294  13.1445  13.1945  13.1974  13.2357  13.2576  13.2678  13.2779
+    13.2970  13.3026  13.3362  13.3764  13.4070  13.4493  13.4855  13.5093
+    14.1952  14.2218  14.2425  14.2709  14.2970  14.3374  14.3488  14.3719
+    14.4042  14.4355  14.5037  14.5358  14.6244  14.6313  14.6396  14.6578
+    14.9139  14.9451  14.9541  14.9809  14.9867  14.9917  15.0237  15.0413
+    15.0596  15.0742  15.0920  15.1380  15.1718  15.1895  15.2013  15.2321
+    15.2470  15.2707  15.2980  15.3293  15.3674  15.3911  15.4374  15.4461
+    15.5392  15.5760  15.6251  15.6426  15.6705  15.7158  15.7660  15.8009
+    15.8142  15.8274  15.8474  15.8847  15.8904  15.9079  15.9371  15.9856
+    16.2436  16.2752  16.2908  16.3455  16.3926  16.4197  16.4651  16.5080
+    16.6576  16.7222  16.7357  16.7874  16.7985  16.8005  16.8304  16.8422
+    16.8503  16.8608  16.8818  16.9310  17.0770  17.0960  17.1365  17.1664
+    17.1747  17.2064  17.2568  17.2778  17.3169  17.3412  17.3920  17.4447
+
+          k =-0.5000 0.5000 0.0000 (294412 PWs)   bands (ev):
+
+   -20.2990 -20.2976 -20.2954 -20.2954 -20.2932 -20.2914 -20.2906 -20.2888
+   -20.2876 -20.2822 -20.2812 -20.2801 -20.2796 -20.2788 -20.2771 -20.2739
+   -20.2730 -20.2701 -20.2659 -20.2636 -20.2635 -20.2619 -20.2612 -20.2607
+   -20.2598 -20.2591 -20.2588 -20.2583 -20.2582 -20.2578 -20.2571 -20.2567
+   -20.2558 -20.2555 -20.2548 -20.2546 -20.2534 -20.2528 -20.2520 -20.2517
+   -20.2514 -20.2513 -20.2509 -20.2500 -20.2484 -20.2478 -20.2471 -20.2469
+   -20.2463 -20.2461 -20.2453 -20.2448 -20.2443 -20.2434 -20.2427 -20.2422
+   -20.2420 -20.2413 -20.2411 -20.2404 -20.2400 -20.2392 -20.2384 -20.2382
+   -20.2381 -20.2376 -20.2371 -20.2368 -20.2364 -20.2354 -20.2352 -20.2348
+   -20.2343 -20.2339 -20.2333 -20.2321 -20.2311 -20.2308 -20.2303 -20.2296
+   -20.2295 -20.2290 -20.2289 -20.2258 -20.2247 -20.2233 -20.2226 -20.2224
+   -20.2221 -20.2218 -20.2215 -20.2209 -20.2199 -20.2194 -20.2193 -20.2185
+   -20.2176 -20.2150 -20.2146 -20.2143 -20.2140 -20.2131 -20.2124 -20.2120
+   -20.2119 -20.2113 -20.2111 -20.2085 -20.2080 -20.2066 -20.2063 -20.2049
+   -20.2047 -20.2038 -20.2012 -20.2009 -20.1987 -20.1980 -20.1973 -20.1963
+   -20.1952 -20.1941 -20.1936 -20.1927 -20.1924 -20.1924 -20.1882 -20.1878
+   -20.1862 -20.1847 -20.1831 -20.1817 -20.1806 -20.1764 -20.1748 -20.1707
+   -20.1640 -20.1621 -20.1576 -20.1555 -20.1551 -20.1499 -20.1498 -20.1485
+   -20.1480 -20.1477 -20.1448 -20.1438 -20.1414 -20.1310 -20.1294 -20.1273
+   -20.1265 -20.1258 -20.1218 -20.1182 -20.1181 -20.1162 -20.0973 -20.0957
+    -7.6859  -7.6843  -7.6831  -7.6819  -7.6814  -7.6791  -7.6781  -7.6761
+    -7.6753  -7.6741  -7.6724  -7.6717  -7.6710  -7.6697  -7.6673  -7.6668
+    -7.6663  -7.6660  -7.6652  -7.6643  -7.6641  -7.6630  -7.6613  -7.6606
+    -7.6592  -7.6583  -7.6580  -7.6577  -7.6571  -7.6563  -7.6553  -7.6542
+    -7.6528  -7.6518  -7.6515  -7.6509  -7.6506  -7.6492  -7.6488  -7.6483
+    -7.6468  -7.6467  -7.6457  -7.6447  -7.6434  -7.6430  -7.6421  -7.6406
+    -7.6398  -7.6392  -7.6381  -7.6370  -7.6360  -7.6358  -7.6348  -7.6337
+    -7.6321  -7.6316  -7.6310  -7.6296  -7.6293  -7.6283  -7.6267  -7.6252
+    -7.6243  -7.6233  -7.6223  -7.6215  -7.6209  -7.6205  -7.6202  -7.6198
+    -7.6195  -7.6192  -7.6178  -7.6166  -7.6154  -7.6141  -7.6137  -7.6127
+    -7.6125  -7.6112  -7.6107  -7.6102  -7.6090  -7.6082  -7.6069  -7.6068
+    -7.6063  -7.6047  -7.6024  -7.6017  -7.5996  -7.5967  -7.5935  -7.5927
+    -7.5824  -7.5814  -7.5783  -7.5774  -7.1713  -7.1653  -7.1621  -7.1595
+    -7.1574  -7.1560  -7.1526  -7.1496  -7.1469  -7.1399  -7.1391  -7.1382
+    -7.1370  -7.1362  -7.1340  -7.1324  -7.1287  -7.1257  -7.1253  -7.1241
+    -7.1221  -7.1188  -7.1162  -7.1149  -7.1139  -7.1117  -7.1110  -7.1085
+    -7.1072  -7.1055  -7.1021  -7.0990  -7.0946  -7.0905  -7.0853  -7.0826
+    -7.0690  -7.0688  -7.0640  -7.0629  -7.0611  -7.0558  -7.0553  -7.0542
+    -7.0519  -7.0485  -7.0457  -7.0449  -7.0428  -7.0410  -7.0388  -7.0380
+    -7.0356  -7.0331  -7.0322  -7.0285  -7.0236  -7.0207  -7.0152  -7.0104
+    -2.9635  -2.9419  -2.8238  -2.7828  -2.4577  -2.4215  -2.3510  -2.3285
+    -2.3040  -2.2390  -2.1829  -2.0777  -1.7318  -1.7063  -1.6724  -1.6368
+    -1.5752  -1.5718  -1.4736  -1.4514  -1.4151  -1.3989  -1.2649  -1.2400
+    -1.1973  -1.1618  -1.0815  -1.0218  -0.6807  -0.6594  -0.5748  -0.5565
+     0.0682   0.0765   0.2236   0.2991   0.4373   0.4488   0.4597   0.4929
+     0.5145   0.5797   0.6064   0.6245   1.0639   1.0999   1.1593   1.1846
+     1.2215   1.2456   1.3312   1.3646   1.8424   1.8560   1.8674   1.8725
+     1.9309   1.9396   1.9578   1.9675   3.2097   3.2140   3.2648   3.2804
+     3.8845   3.8960   3.9150   3.9368   3.9821   3.9978   4.0239   4.0481
+     4.0796   4.1015   4.1214   4.1311   4.1598   4.1793   4.1927   4.2107
+     4.2312   4.2535   4.3057   4.3294   4.7170   4.7391   4.7752   4.7881
+     4.8641   4.8736   4.8976   4.9156   4.9590   4.9874   5.0404   5.0590
+     5.3003   5.3170   5.3257   5.3353   5.3731   5.3778   5.3906   5.4021
+     5.4580   5.4752   5.4874   5.5045   5.5975   5.6163   5.6404   5.6499
+     5.7757   5.7849   5.8098   5.8453   5.8701   5.8859   5.9215   5.9330
+     5.9544   5.9809   6.0358   6.0397   6.9184   6.9561   7.0494   7.0670
+     9.0413   9.1487   9.1717   9.1913   9.2060   9.2275   9.2310   9.2665
+     9.3298   9.3631   9.4095   9.4185   9.4643   9.5011   9.5440   9.5870
+     9.6041   9.6470   9.6975   9.7175   9.7988   9.8078   9.8393   9.8663
+     9.9201   9.9696  10.0491  10.0577  10.0876  10.1611  10.1971  10.2374
+    10.6103  10.6269  10.6342  10.6497  10.6686  10.6996  10.7013  10.7045
+    11.1280  11.1359  11.1805  11.1965  11.2032  11.2292  11.2524  11.2636
+    11.2845  11.2908  11.3239  11.3330  11.3552  11.3735  11.4008  11.4257
+    11.4301  11.4397  11.4455  11.4824  11.5337  11.5490  11.5821  11.6267
+    11.7238  11.7407  11.8172  11.8320  12.3007  12.3114  12.3620  12.4160
+    12.4278  12.4742  12.4838  12.5220  12.5397  12.5824  12.6252  12.6611
+    13.0397  13.0685  13.0828  13.1044  13.1128  13.1199  13.1340  13.1460
+    13.1568  13.1752  13.2009  13.2334  13.2431  13.2548  13.2685  13.2786
+    13.2847  13.2941  13.3060  13.3209  13.3369  13.3443  13.3648  13.3886
+    14.1795  14.2016  14.2219  14.2599  14.2670  14.3076  14.3505  14.3533
+    14.3863  14.4219  14.4694  14.4804  14.6052  14.6295  14.6534  14.6608
+    14.9024  14.9218  14.9455  14.9619  14.9769  14.9866  15.0223  15.0339
+    15.0505  15.0627  15.0927  15.1403  15.1839  15.1936  15.2172  15.2335
+    15.2431  15.2657  15.2995  15.3324  15.3786  15.4366  15.4925  15.5448
+    15.5583  15.5859  15.6288  15.6462  15.6880  15.7194  15.7372  15.7515
+    15.7919  15.8258  15.8392  15.8561  15.8675  15.8907  15.9491  15.9751
+    16.1660  16.2409  16.2941  16.3056  16.4037  16.4743  16.5154  16.5618
+    16.7021  16.7244  16.7400  16.7601  16.7775  16.7920  16.8214  16.8542
+    16.8779  16.8940  16.9040  16.9190  17.0822  17.0926  17.1370  17.1658
+    17.2076  17.2186  17.2321  17.2506  17.3568  17.3921  17.4476  17.4856
+
+     highest occupied, lowest unoccupied level (ev):     7.2833    7.7889
+
+!    total energy              =  -10474.29807547 Ry
+     estimated scf accuracy    <       0.00000798 Ry
+
+     The total energy is the sum of the following terms:
+     one-electron contribution =   -5089.05363464 Ry
+     hartree contribution      =    3104.18514220 Ry
+     xc contribution           =   -2774.67846036 Ry
+     ewald contribution        =   -5715.55137713 Ry
+     Hubbard energy            =       0.80025447 Ry
+
+     convergence has been achieved in  10 iterations
+
+     Writing all to output data dir ./tmp_In0.375Ga0.625As0.0Sb1.0_cube_2x2x2.4/In0.375Ga0.625As0.0Sb1.0_cube_2x2x2.4.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+
+     init_run     :     13.78s CPU     14.15s WALL (       1 calls)
+     electrons    :    409.73s CPU    411.74s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :     10.94s CPU     11.20s WALL (       1 calls)
+     potinit      :      0.15s CPU      0.19s WALL (       1 calls)
+     hinit0       :      1.10s CPU      1.13s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :    390.47s CPU    392.05s WALL (      11 calls)
+     sum_band     :     17.55s CPU     17.63s WALL (      11 calls)
+     v_of_rho     :      1.28s CPU      1.40s WALL (      11 calls)
+     mix_rho      :      0.17s CPU      0.17s WALL (      11 calls)
+
+     Called by c_bands:
+     init_us_2    :      3.53s CPU      3.60s WALL (      24 calls)
+     cegterg      :    371.98s CPU    373.53s WALL (      11 calls)
+
+     Called by *egterg:
+     cdiaghg      :     69.62s CPU     69.70s WALL (     102 calls)
+     h_psi        :    203.65s CPU    204.45s WALL (     104 calls)
+     g_psi        :      0.43s CPU      0.43s WALL (      92 calls)
+
+     Called by h_psi:
+     h_psi:calbec :     30.81s CPU     30.81s WALL (     104 calls)
+     vloc_psi     :     65.57s CPU     65.72s WALL (     104 calls)
+     add_vuspsi   :     29.38s CPU     29.42s WALL (     104 calls)
+     vhpsi        :     77.01s CPU     77.02s WALL (     104 calls)
+
+     General routines
+     calbec       :     39.41s CPU     39.42s WALL (     220 calls)
+     fft          :      1.67s CPU      1.80s WALL (     111 calls)
+     ffts         :      0.06s CPU      0.07s WALL (      11 calls)
+     fftw         :     71.58s CPU     71.77s WALL (   41914 calls)
+
+     Parallel routines
+
+     Hubbard U routines
+     new_ns       :      2.17s CPU      2.17s WALL (      11 calls)
+     vhpsi        :     77.01s CPU     77.02s WALL (     104 calls)
+
+     PWSCF        :   7m 8.28s CPU   7m20.73s WALL
+
+
+   This run was terminated on:   2:10:17  16May2025            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

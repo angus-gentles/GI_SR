@@ -1,0 +1,39 @@
+&CONTROL
+  calculation = 'bands',
+  outdir = 'tmp',
+  prefix = 'tmp',
+  pseudo_dir = '/work/i254/i254/gentles/data/pseudos/VCA/',
+  restart_mode = 'from_scratch',
+  verbosity = 'high',
+/
+&SYSTEM
+  celldm(1) = <a>,
+  ecutwfc = 120,
+  ibrav = 2,
+  nat = 2,
+  nbnd = 20,
+  ntyp = 2,
+/
+&ELECTRONS
+/
+&IONS
+/
+&CELL
+/
+ATOMIC_SPECIES
+  A  <Am> <A_pseudo>
+  B  <Bm>  <B_pseudo>
+
+ATOMIC_POSITIONS alat
+  A 0.000000 0.000000 0.000000
+  B 0.250000 0.250000 0.250000
+
+K_POINTS tpiba_b
+3
+  0.5 0.5 0.5 90
+  0.0 0.0 0.0 100
+  0.0 1 0.0 40
+
+HUBBARD (atomic)
+U A-<NA>p <AU>
+U B-<NB>p <BU>
