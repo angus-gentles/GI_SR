@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Mon Feb 19 14:29:39 2024
-
-@author: gentles
+Extract the lowest-energy relaxed structure from a QE relaxation output file.
 """
 
 import re
@@ -11,6 +9,7 @@ import numpy as np
 import argparse
 
 def extract_atomic_positions(output_file):
+    # Collect the initial coordinates and every later ATOMIC_POSITIONS block.
     print(output_file)
     p1=re.compile(r"(\S+)\s+tau\(\s+1\)\s+=\s+\(\s+(\S+)\s+(\S+)\s+(\S+)\s+\)")
     with open(output_file, 'r') as f:
@@ -46,6 +45,7 @@ def extract_atomic_positions(output_file):
         
 
 def extract_lattices(output_file):
+    # Track the initial cell and any updated CELL_PARAMETERS blocks during relaxation.
     p1=re.compile(r'CELL_PARAMETERS \(alat= ([0-9|\.]+)\)')
     p2=re.compile(r"celldm\(1\)=\s+(\S+)")
     p3=re.compile(r"a\([0-9]\)\s+=\s+\(\s+(\S+)\s+(\S+)\s+(\S+)\s+\)")
@@ -93,6 +93,7 @@ def extract_lattices(output_file):
     return all_coordinates,alat,alats
 
 def extract_energies(output_file):
+    # Return the total energy reported at each ionic step.
     p1=re.compile(r"!\s+total energy\s+=\s+(\S+) Ry")
     with open(output_file, 'r') as fi:
         line='her'

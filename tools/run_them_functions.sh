@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
+# Convenience shell functions for generating directories and running the GI_SR QE workflow.
+
 run_them_3 () { 
+    # Minimal setup pass: generate the directory, copy inputs, and write the first relax input.
     cur=$(pwd)
     x=$1
     y=$2
@@ -34,6 +37,7 @@ run_them_3 () {
  }
  
  run_them () { 
+     # Full workflow for enumerated .crys structures: relax, extract, SCF, then clean scratch files.
     cur=$(pwd)
     x=$1
     y=$2
@@ -88,6 +92,7 @@ run_them_3 () {
  }
 
 run_them_2 () { 
+    # Variant of run_them kept as a separate entry point for alternate invocation patterns.
     cur=$(pwd)
     x=$1
     y=$2
@@ -142,6 +147,7 @@ run_them_2 () {
  }
 
 run_them_cont () { 
+    # Resume an interrupted set of calculations, skipping directories with a finished SCF output.
     cur=$(pwd)
     x=$1
     y=$2
@@ -198,6 +204,7 @@ run_them_cont () {
  }
 
 run_them_cont_2 () { 
+    # Resume variant that uses the alternate relaxation k-point section file.
     cur=$(pwd)
     x=$1
     y=$2

@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Mon Dec  4 14:13:26 2023
-
-@author: gentles
+Relabel atoms in an XYZ file according to their nearest-neighbor environment.
 """
 
 import numpy as np
@@ -11,6 +9,7 @@ import pandas as pd
 
 
 def make_nn_numbers(xyz_data,lattice):
+    # Build a small translated supercell so nearest neighbors can be counted with PBC-like wrapping.
     a=xyz_data
     c=lattice
     els=a[:,0]

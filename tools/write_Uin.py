@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Tue Feb 27 13:24:35 2024
-
-@author: aget
+Write interpolated Hubbard-U parameters for a requested alloy composition.
 """
 
 import json
@@ -11,6 +9,7 @@ import numpy as np
 import argparse
 
 def write_Uin(x,y,U_base_file,U_out_file):
+    # Interpolate binary-endpoint U values onto the requested ternary/quaternary composition.
     
     with open(U_base_file,'r') as ui:
         U_params=json.load(ui)
@@ -27,6 +26,7 @@ def write_Uin(x,y,U_base_file,U_out_file):
         
         
 def write_LIU(U_base_file='U_base.json',U_out_file='U_in.json'):
+    # Helper for generating a labeled-interaction U table across five composition samples.
     with open(U_base_file,'r') as ui:
         U_params=json.load(ui)
     U_in={}

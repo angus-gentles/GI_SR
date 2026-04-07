@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+"""Expand YAML configurations into one or more .crys files with real atom labels."""
+
 import numpy as np
 import os
 import sys 
@@ -7,6 +9,7 @@ import argparse
 import yaml
 
 def replace_atom_labels(input_file, output_file, a_list, b_list):
+    # Replace placeholder A/B sublattice labels in a template .crys file.
     with open(input_file, 'r') as f:
         lines = f.readlines()
 
@@ -34,6 +37,7 @@ def replace_atom_labels(input_file, output_file, a_list, b_list):
         f.writelines(new_lines)
 
 def extract_configuration(yaml_file):
+    # Return the first configuration from a sqsgenerator result file.
     with open(yaml_file, 'r') as f:
         data = yaml.safe_load(f)
 
@@ -44,6 +48,7 @@ def extract_configuration(yaml_file):
     return configuration
 
 def extract_all_configurations(yaml_file):
+    # Return all configurations keyed by their integer configuration id.
     with open(yaml_file, 'r') as f:
         data = yaml.safe_load(f)
 

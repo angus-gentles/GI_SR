@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Fri Feb  9 12:48:41 2024
-
-@author: aget
+Helper class for reading sqsgenerator YAML files and exporting crystal/XYZ views.
 """
 import numpy as np
 import yaml
 
 class yaml_proc(object):
     def __init__(self,yaml_in,yaml_original):
+        # Read both the generated result file and the original template for supercell metadata.
         with open(yaml_in,'r') as fi:
             data=yaml.safe_load(fi)
             fi.close()
@@ -33,6 +32,7 @@ class yaml_proc(object):
         self.which=np.array(data['which'])
 
     def prepare_lattice(self,a):
+        # Rescale the normalized lattice vectors into the requested physical lattice constant.
         self.lattice=self.lattice/self.lattice.max()
         self.lattice=self.lattice*self.sc
         self.lattice=self.lattice*a*0.5

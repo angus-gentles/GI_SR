@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Mon Feb 19 17:07:27 2024
-
-@author: gentles
+Prepare the follow-up QE SCF input from a relaxed .crys structure.
 """
 import numpy as np
 import pymatgen as pmg
@@ -58,6 +56,7 @@ crys_file=args.crys_out
 #base_nbnd=18
 p1=re.compile(r'alat=([0-9|.]+)')
 
+# Recover the relaxed lattice parameter from the comment line written by relax_crys.py.
 with open(crys_file,'r') as fi:
     file1=fi.readlines()
     alat='none'

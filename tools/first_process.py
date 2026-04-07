@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Thu Feb 15 13:53:57 2024
-
-@author: aget
+Generate an SQS input, run sqsgenerator, and emit matching .crys/.xyz files.
 """
 import numpy as np
 from yaml_class import yaml_proc
@@ -15,6 +13,7 @@ import subprocess as sp
 from interpolation_a_PBE_cp2k import interpolation_a_PBE as cp2k_interpolation_a
 
 def a_interpolation(x,y):
+    # Bilinear interpolation of the lattice constant across the four binary end points.
     xar=np.array([x,1-x])
     yar=np.array([1-y,y])
     Q=np.array([[11.51003,10.63214],[12.38362,11.73008]])
@@ -91,6 +90,7 @@ s=re.sub('<Sbn>', str(Sbn), s)
 with open(yaml_name,'w') as fo:
     fo.write(s)
 
+# Launch sqsgenerator after templating the requested composition into the YAML file.
 runout=sp.run(['sqsgen run iteration %s'%yaml_name],shell=True)
 
 ab=yaml_proc('%s.result.yaml'%(base),'%s.yaml'%base)

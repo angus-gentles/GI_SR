@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Mon Jan 29 15:23:27 2024
-
-@author: gentles
+Standalone YAML-to-XYZ/.crys conversion helpers for sqsgenerator outputs.
 """
 
 import yaml
@@ -11,6 +9,7 @@ import numpy as np
 
 
 def yaml_to_xyz(yaml_in,xyz_out,lattice_out=False):
+    # Export the first configuration in a YAML file to cartesian XYZ coordinates.
     with open(yaml_in,'r') as fi:
         data=yaml.safe_load(fi)
         fi.close()
@@ -30,6 +29,7 @@ def yaml_to_xyz(yaml_in,xyz_out,lattice_out=False):
         return lattice
     
 def yaml_to_xyz_all_configs(yaml_in,xyz_out,lattice_out=False):
+    # Concatenate every configuration in the YAML file into a multi-frame XYZ file.
     with open(yaml_in,'r') as fi:
         data=yaml.safe_load(fi)
         fi.close()
@@ -50,6 +50,7 @@ def yaml_to_xyz_all_configs(yaml_in,xyz_out,lattice_out=False):
         return lattice
     
 def yaml_to_crys_all_configs(yaml_in,xyz_out,lattice_out=False):
+    # Concatenate every configuration while preserving fractional crystal coordinates.
     with open(yaml_in,'r') as fi:
         data=yaml.safe_load(fi)
         fi.close()
@@ -72,6 +73,7 @@ def yaml_to_crys_all_configs(yaml_in,xyz_out,lattice_out=False):
 #yaml_in='In0.5Ga0.5As1.0Sb0.0.result.yaml'
 #xyz_out='test.xyz'
 def yaml_to_crys(yaml_in,crys_out,lattice_out=False):
+    # Export the first configuration in a YAML file to the simple .crys text format.
     with open(yaml_in,'r') as fi:
         data=yaml.safe_load(fi)
         fi.close()

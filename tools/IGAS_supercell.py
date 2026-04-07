@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Fri Feb 16 15:04:17 2024
-
-@author: aget
+Utilities for building Quantum ESPRESSO inputs from GI_SR alloy structures.
 """
 import json
 from yaml_class import yaml_proc
 import numpy as np
 import os
+import re
 from pymatgen.io.pwscf import PWInput
 from pymatgen.core.structure import *
 from yaml_class import yaml_proc
@@ -19,6 +18,7 @@ from pymatgen.core.periodic_table import DummySpecies, Element, Species, get_el_
 class IGAS_supercell(object):
     def __init__(self,base,U_in={},yaml_out_file='None',crys_file='None',
                  input_data={},pseudopotentials={},kgrid=[],ksection_file='ksection.txt'):
+    # Accept either a YAML SQS result or a pre-generated .crys file as input.
         self.U=U_in
         self.base=base
         yaml_original="%s.yaml"%base
@@ -94,6 +94,7 @@ class IGAS_supercell(object):
         
 
     def write(self,name='generic'):
+        # Write a QE input file, then patch the generated text with custom k-point and Hubbard sections.
         infile='%s.%s.in'%(self.base,name)
         self.name=name
         lattice=[[1,0,0],[0,1,0],[0,0,1]]
@@ -138,6 +139,7 @@ class IGAS_supercell(object):
         
 
     def calc(self):
+        # Run the prepared QE input with the Slurm-provided MPI size.
         infile='%s.%s.in'%(self.base,self.name)
         outfile='%s.%s.out'%(self.base,self.name)
         this=sp.run('mpirun -np $SLURM_NPROCS pw.x < %s > %s'%(infile,outfile),shell=True)

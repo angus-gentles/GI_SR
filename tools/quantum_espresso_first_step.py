@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Fri Feb 16 13:31:25 2024
-
-@author: aget
+Prepare the initial QE relaxation input for a GI_SR alloy supercell.
 """
 
 import numpy as np
