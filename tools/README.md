@@ -59,10 +59,3 @@ run_them 1.0 0.5 3 A Ga
 
 - Several scripts hard-code assumptions about local directory naming, Slurm variables such as `SLURM_NPROCS`, and the shared `/work/i254/i254/gentles` environment.
 
-## Suggested maintenance direction
-
-If this directory grows further, the clean split would be:
-
-- keep reusable library code in importable Python modules,
-- keep CLI entry points as small wrappers,
-- move the long shell workflow functions into versioned job scripts or a simple Python driver.

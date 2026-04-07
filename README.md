@@ -79,11 +79,3 @@ If you are starting from the code rather than from an existing calculation direc
 - `input_data.json`, `U_base.json`, `a_base.json`, and the `ksection_*.txt` files for the physical and QE setup,
 - one representative `dir_In.../` directory if you want to see the generated layout in practice.
 
-## Maintenance note
-
-The directory currently mixes source code, job scripts, logs, intermediate files, and final outputs. If it needs to become easier to maintain, the cleanest next step would be separating:
-
-- reusable code,
-- run scripts,
-- generated calculation directories,
-- aggregated results and figures.
